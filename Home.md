@@ -5,7 +5,7 @@ Orabuntu-lxc is container deployment automation software that has the following 
 * Creates pre-requisites-ready Oracle Enterprise Linux (OEL) Versions OEL5, OEL6 and OEL7 LXC Containers
 * Creates an OpenvSwitch networking backbone and puts LXC Containers on the OpenvSwitch VLAN-tagged networks
 * Uses DHCP integrated with BIND9 to deliver DHCP public addresses
-* Optionally adds in additional networks for Oracle RAC private networks and ASM Flex Cluster private networks
+* Optionally adds in additional networks for (e.g. for Oracle RAC private networks and 12c ASM Flex Cluster)
 * Includes an optional automated deployment of SCST Linux SAN for full 4K and 512-byte native storage block formats
 * Integrates to physical network host interfaces using simple iptables rules
 * Supports running Oracle 12c RAC ASM GNS Flex Clusters in OEL containers ontop of Ubuntu 15.x host OS
