@@ -1,4 +1,4 @@
-Welcome to the orabuntu-lxc wiki!
+# Welcome to the Orabuntu-LXC Wiki!
 
 Orabuntu-lxc is container deployment automation software that has the following features:
 
