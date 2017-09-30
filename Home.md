@@ -1,7 +1,9 @@
 # Welcome to the Orabuntu-LXC Wiki
 
-Orabuntu-lxc is container deployment automation software that has the following features:
+Orabuntu-lxc is container deployment automation turnkey solution software that has the following features:
 
+* Supports Oracle Linux, RedHat Linux, CentOS Linux, and Ubuntu Linux
+* Deploys a turnkey HSC (High-Speed Computing) LXC Linux container, OpenvSwitch SDN, and containerized DNS/DHCP.
 * Creates pre-requisites-ready Oracle Linux (OL) Versions OEL5, OEL6 and OEL7 LXC Containers
 * Creates an OpenvSwitch networking backbone and puts LXC Containers on the OpenvSwitch VLAN-tagged networks
 * Uses DHCP integrated with BIND9 to deliver DHCP public addresses
