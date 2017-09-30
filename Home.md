@@ -13,7 +13,7 @@ Orabuntu-lxc is container deployment automation turnkey solution software that h
 * Integrates to physical network host interfaces using simple iptables rules and is a pure non-invasive network overlay.
 * Supports running Oracle 12c RAC ASM GNS Flex Clusters in OL containers ontop of Oracle/RedHat/CentOS/Ubuntu Linux
 * Is a pure networking add-on and requires very minimal if any changes to out-of-the-box default networking. 
-* Is fully automated and can be packaged up into a .deb package if desired for easy deployment
+* Is fully automated and can be packaged up into a .deb or .rpm package if desired for easy deployment
 
 This wiki is under construction and will be expanded significantly with more information soon.
 
