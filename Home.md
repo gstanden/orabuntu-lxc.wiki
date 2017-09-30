@@ -11,7 +11,7 @@ Orabuntu-lxc is container deployment automation turnkey solution software that h
 * Includes an optional automated deployment of SCST Linux SAN.
 * Through SCST provides optional 4K/4K physical/logical LUNs for use with LXC.
 * Integrates to physical network host interfaces using simple iptables rules and is a pure non-invasive network overlay.
-* Supports running Oracle 12c RAC ASM GNS Flex Clusters in OL containers ontop of Oracle/RedHat/CentOS/Ubuntu Linux
+* Supports running Oracle 12c RAC ASM GNS Flex Clusters in OL LXC containers ontop of Oracle/RedHat/CentOS/Ubuntu Linux
 * Is a pure networking add-on and requires very minimal if any changes to out-of-the-box default networking. 
 * Is fully automated and can be packaged up into a .deb or .rpm package if desired for easy deployment
 
