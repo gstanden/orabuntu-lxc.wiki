@@ -1,4 +1,6 @@
-Configure a VirtualBox VM so that it gets DHCP provided IP address from Orabuntu-LXC DNS/DHCP container.  This configuration will provide full networking between the VM and the LXC and Docker containers.  
+Configure a VirtualBox VM so that it gets DHCP provided IP address from Orabuntu-LXC DNS/DHCP container.  This configuration will provide full networking between the VM and the LXC and Docker containers.
+
+Orabuntu-LXC must first have been configured on the host on which the VirtualBox VM is running.
 
 Orabuntu-LXC uses two separate networks so two adapters are configured as shown below.  
 
