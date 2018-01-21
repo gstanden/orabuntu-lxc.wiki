@@ -112,7 +112,7 @@ Archive:  master.zip
 ... (unzip output redacted for brevity)  
   inflating: orabuntu-lxc-master/uekulele/uekulele-services-5.sh 
 ```
-Edit the uekulele-services-0.sh script as needed (optional creation of install user)
+If the current user has SUDO ALL privileges then that user can be used for the install.  Alternatively, Orabuntu-LXC includes a script to create a user to own the Orabuntu-LXC install.  The "uekulele" code tree is used for RedHat-family linux distributions supported by Orabuntu-LXC (Redhat 7, CentOS 7, Fedora 27, Oracle Linux 7).  Optionally configure and run the "uekulele-services-0.sh" script to create the user account for the Orabuntu-LXC install as shown below.Edit the uekulele-services-0.sh script as needed (optional creation of install user)
 ```
 [ubuntu@ol74b-server Downloads]$ cd orabuntu-lxc-master/uekulele/
 [ubuntu@ol74b-server uekulele]$ cat uekulele-services-0.sh
@@ -157,4 +157,3 @@ sudo chown orabuntu:orabuntu /home/${USERNAME}/Downloads
 
 [ubuntu@ol74b-server uekulele]$ 
 ```
-If the current user has SUDO ALL privileges then that user can be used for the install.  Alternatively, Orabuntu-LXC includes a script to create a user to own the Orabuntu-LXC install.  The "uekulele" code tree is used for RedHat-family linux distributions supported by Orabuntu-LXC (Redhat 7, CentOS 7, Fedora 27, Oracle Linux 7).  Optionally configure and run the "uekulele-services-0.sh" script to create the user account for the Orabuntu-LXC install as shown below.
