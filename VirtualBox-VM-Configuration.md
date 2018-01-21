@@ -12,7 +12,7 @@ For the second adapter, choose any of the "a" {a2, a3, a4, a5} except do NOT use
 
 ![](https://orabuntu.files.wordpress.com/2018/01/adapter-2.png)
 
-Start the VM.  Login to the VM using it's hostname (because it will already be in Orabuntu-LXC DNS/DHCP).
+Start the VM.  Login to the VM using it's hostname (because it will already be in Orabuntu-LXC DNS/DHCP).  In this example the hostname of the VM is "ol74b-server" which is an Oracle Linux 7.4 server edition minimal install VM.
 
 ```
 ubuntu@santorini:~$ ssh ol74b-server
