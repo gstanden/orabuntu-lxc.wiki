@@ -90,7 +90,7 @@ Download the Orabuntu-LXC software from here:  https://github.com/gstanden/orabu
 (redacted for brevity)
 Saving to: ‘master.zip’
 
-100%[===============================================>] 642,913     2.46MB/s   in 0.2s   
+100%[==============================>] 642,913     2.46MB/s   in 0.2s   
 
 2018-01-21 14:52:46 (2.46 MB/s) - ‘master.zip’ saved [642913/642913]
 ```
