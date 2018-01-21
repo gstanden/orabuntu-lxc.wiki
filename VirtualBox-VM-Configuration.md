@@ -85,9 +85,8 @@ lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
 Download the Orabuntu-LXC software from here:  https://github.com/gstanden/orabuntu-lxc.
 
 ```
-[ubuntu@ol74b-server Downloads]$ pwd
-/home/ubuntu/Downloads
-[ubuntu@ol74b-server Downloads]$ wget https://github.com/gstanden/orabuntu-lxc/archive/master.zip
+[ubuntu@ol74b-server]$ wget https://github.com/gstanden/orabuntu-lxc/archive/master.zip
+
 --2018-01-21 14:52:45--  https://github.com/gstanden/orabuntu-lxc/archive/master.zip
 Resolving github.com (github.com)... 192.30.253.112, 192.30.253.113
 Connecting to github.com (github.com)|192.30.253.112|:443... connected.
@@ -100,17 +99,12 @@ HTTP request sent, awaiting response... 200 OK
 Length: 642913 (628K) [application/zip]
 Saving to: ‘master.zip’
 
-100%[=================================================================>] 642,913     2.46MB/s   in 0.2s   
+100%[===============================================>] 642,913     2.46MB/s   in 0.2s   
 
 2018-01-21 14:52:46 (2.46 MB/s) - ‘master.zip’ saved [642913/642913]
-
-[ubuntu@ol74b-server Downloads]$ tar -tvf
-tar: option requires an argument -- 'f'
-Try `tar --help' or `tar --usage' for more information.
-[ubuntu@ol74b-server Downloads]$ tar -tvf master.zip 
-tar: This does not look like a tar archive
-tar: Skipping to next header
-tar: Exiting with failure status due to previous errors
+```
+Unzip the software.
+```
 [ubuntu@ol74b-server Downloads]$ unzip master.zip
 Archive:  master.zip
 456e0071da022d7f21ff45eee05804ac7419b7bc
@@ -118,7 +112,8 @@ Archive:  master.zip
 ... (unzip output redacted for brevity)  
   inflating: orabuntu-lxc-master/uekulele/uekulele-services-5.sh 
 ```
- 
+Edit the uekulele-services-0.sh script as needed (optional creation of install user)
+```
 [ubuntu@ol74b-server Downloads]$ cd orabuntu-lxc-master/uekulele/
 [ubuntu@ol74b-server uekulele]$ cat uekulele-services-0.sh
 #!/bin/bash
@@ -161,4 +156,5 @@ sudo mkdir -p  /home/${USERNAME}/Downloads
 sudo chown orabuntu:orabuntu /home/${USERNAME}/Downloads
 
 [ubuntu@ol74b-server uekulele]$ 
+```
 If the current user has SUDO ALL privileges then that user can be used for the install.  Alternatively, Orabuntu-LXC includes a script to create a user to own the Orabuntu-LXC install.  The "uekulele" code tree is used for RedHat-family linux distributions supported by Orabuntu-LXC (Redhat 7, CentOS 7, Fedora 27, Oracle Linux 7).  Optionally configure and run the "uekulele-services-0.sh" script to create the user account for the Orabuntu-LXC install as shown below.
