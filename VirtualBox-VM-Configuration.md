@@ -85,7 +85,7 @@ lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
 Download the Orabuntu-LXC software from here:  https://github.com/gstanden/orabuntu-lxc.
 
 ```
-[ubuntu@ol74b-server]$ wget https://github.com/gstanden/orabuntu-lxc/archive/master.zip
+[ubuntu@ol74b]$ wget https://github.com/gstanden/orabuntu-lxc/archive/master.zip
 
 (redacted for brevity)
 Saving to: ‘master.zip’
