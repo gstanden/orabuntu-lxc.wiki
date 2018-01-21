@@ -10,6 +10,6 @@ For the first adapter, choose any of the "s" {s2, s3, s4, s5} except do NOT use 
 
 ![](https://orabuntu.files.wordpress.com/2018/01/adapter-1.png)
 
-For the first adapter, choose any of the "a" {a2, a3, a4, a5} except do NOT use a1.
+For the second adapter, choose any of the "a" {a2, a3, a4, a5} except do NOT use a1.
 
 ![](https://orabuntu.files.wordpress.com/2018/01/adapter-2.png)
