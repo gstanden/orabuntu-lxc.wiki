@@ -87,16 +87,7 @@ Download the Orabuntu-LXC software from here:  https://github.com/gstanden/orabu
 ```
 [ubuntu@ol74b-server]$ wget https://github.com/gstanden/orabuntu-lxc/archive/master.zip
 
---2018-01-21 14:52:45--  https://github.com/gstanden/orabuntu-lxc/archive/master.zip
-Resolving github.com (github.com)... 192.30.253.112, 192.30.253.113
-Connecting to github.com (github.com)|192.30.253.112|:443... connected.
-HTTP request sent, awaiting response... 302 Found
-Location: https://codeload.github.com/gstanden/orabuntu-lxc/zip/master [following]
---2018-01-21 14:52:45--  https://codeload.github.com/gstanden/orabuntu-lxc/zip/master
-Resolving codeload.github.com (codeload.github.com)... 192.30.253.120, 192.30.253.121
-Connecting to codeload.github.com (codeload.github.com)|192.30.253.120|:443... connected.
-HTTP request sent, awaiting response... 200 OK
-Length: 642913 (628K) [application/zip]
+(redacted for brevity)
 Saving to: ‘master.zip’
 
 100%[===============================================>] 642,913     2.46MB/s   in 0.2s   
