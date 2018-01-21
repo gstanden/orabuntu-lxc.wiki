@@ -3,17 +3,17 @@
 Orabuntu-lxc is container deployment automation turnkey solution software that has the following features:
 
 * Supports Oracle Linux, Fedora Linux, RedHat Linux, CentOS Linux, and Ubuntu Linux
-* Deploys a HSC (High-Speed Computing) LXC Linux containers, Docker containersOpenvSwitch SDN, and containerized DNS/DHCP and optional SCST Linux production-quality SAN turnkey solution.
+* Deploys a HSC (High-Speed Computing) Linux containers on OpenvSwitch infrastructure.
 * Creates pre-requisites-ready Oracle Linux (OL) Versions OEL5, OEL6 and OEL7 LXC Containers
-* Creates an OpenvSwitch networking backbone and puts LXC Containers on the OpenvSwitch VLAN-tagged networks
+* Creates an OpenvSwitch networking backbone with built-in VLAN support
 * Uses DHCP integrated with BIND9 to deliver DHCP public addresses
-* Optionally adds in additional networks for (e.g. for Oracle RAC private networks and 12c ASM Flex Cluster)
+* Allows use of any IP address range, any domain name, and can be installed from any user account with SUDO ALL
 * Includes an optional automated deployment of SCST Linux SAN.
 * Through SCST provides optional 4K/4K physical/logical LUNs for use with LXC.
-* Integrates to physical network host interfaces using simple iptables rules and is a pure non-invasive network overlay.
-* Supports running Oracle 12c RAC ASM GNS Flex Clusters in OL LXC containers ontop of Oracle/RedHat/CentOS/Ubuntu Linux
+* Integrates to physical network host interfaces using simple iptables rules
+* Supports running Oracle Enterprise Software products
 * Is a pure networking add-on and requires very minimal if any changes to out-of-the-box default networking. 
-* Is fully automated and can be packaged up into a .deb or .rpm package if desired for easy deployment
+* Provides out-of-the-box WAN networking for all containers
+* Provides fully networking between all containers, VMs and physical hosts to each other and to the WAN
 
-This wiki is under construction and will be expanded significantly with more information soon.
 
