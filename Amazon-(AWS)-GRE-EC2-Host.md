@@ -20,7 +20,7 @@ This installation requires only a very basic knowledge of how to launch an AWS E
 
 #### AWS System Requirements
 
-The EC2 instances that will belong to the Orabuntu-LXC federation of EC2 instances must be able to ping each other and must be able to pass traffic over port 22 SSH among themselves.
+The AWS EC2 instances that will belong to the Orabuntu-LXC federation of EC2 instances must be able to ping each other and must be able to pass traffic over port 22 SSH among themselves.
 
 ### Installing Orabuntu-LXC on AWS
 
