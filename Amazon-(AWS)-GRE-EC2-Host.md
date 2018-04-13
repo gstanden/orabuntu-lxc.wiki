@@ -420,7 +420,14 @@ orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$
 ```
 #### Edit the anylinux-services.GRE.HOST.sh file
 
+```
+orabuntu@ip-10-0-131-213:~$ cd orabuntu-lxc-master/anylinux/
+
+orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ vi anylinux-services.GRE.HOST.sh
+```
+
 The edits required in the anylinux-services.GRE.HOST file are the SPOKEIP and the HUBIP.  In this example, the values to be put in the file are as shown below.
+
 ```
 if [ -z $2 ]
 then
