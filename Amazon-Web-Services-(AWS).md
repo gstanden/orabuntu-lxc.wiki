@@ -184,3 +184,10 @@ uid=1001(orabuntu) gid=1001(orabuntu) groups=1001(orabuntu),27(sudo)
 
 ubuntu@ip-10-0-131-213:~/orabuntu-lxc-master/orabuntu$
 ```
+#### Reboot Ubuntu EC2 Instance
+```
+ubuntu@ip-10-0-131-213:~/orabuntu-lxc-master/orabuntu$ sudo reboot
+Connection to ec2-54-92-249-189.compute-1.amazonaws.com closed by remote host.
+Connection to ec2-54-92-249-189.compute-1.amazonaws.com closed.
+orabuntu@pasadena1:~/Downloads$ 
+```
