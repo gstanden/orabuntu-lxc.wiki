@@ -18,6 +18,7 @@ Orabuntu-LXC has a custom AMI on the roadmap for 2018 but it is not yet availabl
 
 ```
 orabuntu@pasadena1:~/Downloads$ ssh -i "gilkey1.pem" ubuntu@ec2-54-92-249-189.compute-1.amazonaws.com
+
 The authenticity of host 'ec2-54-92-249-189.compute-1.amazonaws.com (54.92.249.189)' can't be established.
 ECDSA key fingerprint is SHA256:U8mals1+duA0W/FJd0RfIE0GDbSIJQ49TrKG6OMLYOk.
 Are you sure you want to continue connecting (yes/no)? yes
