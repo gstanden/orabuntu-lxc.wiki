@@ -113,22 +113,10 @@ Need to get 21.3 MB of archives.
 After this operation, 33.8 kB disk space will be freed.
 Do you want to continue? [Y/n] Y
 Get:1 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 dpkg amd64 1.18.4ubuntu1.4 [2,088 kB]
-Get:2 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 libapt-pkg5.0 amd64 1.2.26 [706 kB]
-Get:3 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 libapt-inst2.0 amd64 1.2.26 [55.4 kB]
-Get:4 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 apt amd64 1.2.26 [1,043 kB]
-Get:5 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 apt-utils amd64 1.2.26 [197 kB]
-Get:6 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 libsystemd0 amd64 229-4ubuntu21.2 [205 kB]
-Get:7 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 libpam-systemd amd64 229-4ubuntu21.2 [115 kB]
 (output redacted for brevity)
 .
 .
 .
-update-initramfs: deferring update (trigger activated)
-Setting up python3-distupgrade (1:16.04.25) ...
-Setting up ubuntu-release-upgrader-core (1:16.04.25) ...
-Setting up xdg-user-dirs (0.15-2ubuntu6.16.04.1) ...
-Setting up python3-problem-report (2.20.1-0ubuntu2.16) ...
-Setting up python3-apport (2.20.1-0ubuntu2.16) ...
 Setting up apport (2.20.1-0ubuntu2.16) ...
 Processing triggers for libc-bin (2.23-0ubuntu10) ...
 Processing triggers for initramfs-tools (0.122ubuntu8.11) ...
@@ -136,4 +124,17 @@ update-initramfs: Generating /boot/initrd.img-4.4.0-1052-aws
 W: mdadm: /etc/mdadm/mdadm.conf defines no arrays.
 ubuntu@ip-10-0-131-213:~$ 
 ```
+#### Install packages
+
+ubuntu@ip-10-0-131-213:~$ sudo apt-get -y install wget unzip net-tools bind9utils
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+(output redacted for brevity)
+.
+.
+.
+Setting up bind9utils (1:9.10.3.dfsg.P4-8ubuntu1.10) ...
+Setting up unzip (6.0-20ubuntu1) ...
+ubuntu@ip-10-0-131-213:~$ 
 ```
