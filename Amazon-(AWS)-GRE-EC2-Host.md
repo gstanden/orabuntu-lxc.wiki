@@ -21,7 +21,7 @@ Note that in what follows below, an [an Orabuntu-LXC release](https://github.com
 
 First install an Orabuntu-LXC HUB host following [the instructions here](https://github.com/gstanden/orabuntu-lxc/wiki/Amazon-(AWS)-HUB-EC2-Host).
 
-#### Connect to the GRE EC2 host
+#### Connect to the new GRE EC2 host
 
 ```
 orabuntu@pasadena1:~/Downloads$ ssh -i "gilkey1.pem" ubuntu@ec2-54-92-249-189.compute-1.amazonaws.com
