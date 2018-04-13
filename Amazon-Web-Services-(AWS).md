@@ -62,6 +62,7 @@ Edit the /etc/hosts to include the hostname and ip address of the host as shown 
 
 ```
 ubuntu@ip-10-0-131-213:~$ sudo vi /etc/hosts
+
 sudo: unable to resolve host ip-10-0-131-213: Connection timed out
 ubuntu@ip-10-0-131-213:~$ cat /etc/hosts
 127.0.0.1 localhost
@@ -78,6 +79,7 @@ ubuntu@ip-10-0-131-213:~$
 #### Retest the "sudo" command to verify warning gone
 ```
 ubuntu@ip-10-0-131-213:~$ sudo su -
+
 root@ip-10-0-131-213:~# exit
 logout
 ubuntu@ip-10-0-131-213:~$ 
@@ -85,6 +87,7 @@ ubuntu@ip-10-0-131-213:~$
 #### Update Ubuntu EC2 instance
 ```
 ubuntu@ip-10-0-131-213:~$ sudo apt-get update
+
 Hit:1 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial InRelease
 Get:2 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates InRelease [102 kB]
 (redacted for brevity)
@@ -99,6 +102,7 @@ ubuntu@ip-10-0-131-213:~$
 #### Upgrade Ubuntu EC2 instance
 ```
 ubuntu@ip-10-0-131-213:~$ sudo apt-get upgrade
+
 Reading package lists... Done
 Building dependency tree       
 Reading state information... Done
@@ -128,6 +132,7 @@ ubuntu@ip-10-0-131-213:~$
 #### Install packages
 ```
 ubuntu@ip-10-0-131-213:~$ sudo apt-get -y install wget unzip net-tools bind9utils
+
 Reading package lists... Done
 Building dependency tree       
 Reading state information... Done
@@ -162,6 +167,7 @@ master.zip                                                      [ <=>           
 #### Unzip Orabuntu-LXC Git Archive
 ```
 ubuntu@ip-10-0-131-213:~$ unzip master.zip 
+
 Archive:  master.zip
 691038a8638729278b56248dc5ad7972e61b4374
    creating: orabuntu-lxc-master/
@@ -181,6 +187,7 @@ ubuntu@ip-10-0-131-213:~/orabuntu-lxc-master/orabuntu$ ./orabuntu-services-0.sh
 #### Verify Orabuntu-LXC User
 ```
 ubuntu@ip-10-0-131-213:~/orabuntu-lxc-master/orabuntu$ id orabuntu
+
 uid=1001(orabuntu) gid=1001(orabuntu) groups=1001(orabuntu),27(sudo)
 
 ubuntu@ip-10-0-131-213:~/orabuntu-lxc-master/orabuntu$
@@ -188,6 +195,7 @@ ubuntu@ip-10-0-131-213:~/orabuntu-lxc-master/orabuntu$
 #### Reboot Ubuntu EC2 Instance
 ```
 ubuntu@ip-10-0-131-213:~/orabuntu-lxc-master/orabuntu$ sudo reboot
+
 Connection to ec2-54-92-249-189.compute-1.amazonaws.com closed by remote host.
 Connection to ec2-54-92-249-189.compute-1.amazonaws.com closed.
 orabuntu@pasadena1:~/Downloads$ 
@@ -195,6 +203,7 @@ orabuntu@pasadena1:~/Downloads$
 #### Login Ubuntu EC2 Instance
 ```
 orabuntu@pasadena1:~/Downloads$ ssh -i "gilkey1.pem" ubuntu@ec2-54-92-249-189.compute-1.amazonaws.com
+
 Welcome to Ubuntu 16.04.4 LTS (GNU/Linux 4.4.0-1052-aws x86_64)
 
  * Documentation:  https://help.ubuntu.com
@@ -214,10 +223,13 @@ ubuntu@ip-10-0-131-213:~$
 #### Delete Orabuntu-LXC Git Archive
 ```
 ubuntu@ip-10-0-131-213:~$ ls -lrt
+
 total 568
 drwxrwxr-x 7 ubuntu ubuntu   4096 Apr 12 18:52 orabuntu-lxc-master
 -rw-rw-r-- 1 ubuntu ubuntu 577395 Apr 13 14:35 master.zip
+
 ubuntu@ip-10-0-131-213:~$ rm -rf orabuntu-lxc-master master.zip
+
 ubuntu@ip-10-0-131-213:~$ ls -lrt
 total 0
 ubuntu@ip-10-0-131-213:~$
@@ -225,6 +237,7 @@ ubuntu@ip-10-0-131-213:~$
 #### Connect to orabuntu user
 ```
 ubuntu@ip-10-0-131-213:~$ sudo su - orabuntu
+
 To run a command as administrator (user "root"), use "sudo <command>".
 See "man sudo_root" for details.
 
@@ -233,6 +246,7 @@ orabuntu@ip-10-0-131-213:~$
 #### Download Orabuntu-LXC Git Archive
 ```
 orabuntu@ip-10-0-131-213:~$ wget https://github.com/gstanden/orabuntu-lxc/archive/master.zip
+
 --2018-04-13 14:51:31--  https://github.com/gstanden/orabuntu-lxc/archive/master.zip
 Resolving github.com (github.com)... 192.30.253.112, 192.30.253.113
 Connecting to github.com (github.com)|192.30.253.112|:443... connected.
@@ -254,6 +268,7 @@ orabuntu@ip-10-0-131-213:~$
 #### Unzip Orabuntu-LXC Git Archive
 ```
 orabuntu@ip-10-0-131-213:~$ unzip master.zip
+
 Archive:  master.zip
 691038a8638729278b56248dc5ad7972e61b4374
    creating: orabuntu-lxc-master/
@@ -268,6 +283,7 @@ orabuntu@ip-10-0-131-213:~$
 #### Navigate to anylinux directory
 ```
 orabuntu@ip-10-0-131-213:~$ cd orabuntu-lxc-master/anylinux/
+
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ 
 
 ```
