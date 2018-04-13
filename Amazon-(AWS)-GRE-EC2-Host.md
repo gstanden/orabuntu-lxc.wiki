@@ -446,10 +446,92 @@ else
 fi
 ```
 
-#### Install Orabuntu-LXC HUB host
+#### Install Orabuntu-LXC GRE host
 
-The Orabuntu-LXC HUB host is the first install in any Orabuntu-LXC deployment. 
+As many Orabuntu-LXC GRE hosts as needed can be added to the deployment. 
+
+##### Be sure to include the "new" parameter when running anylinux-service.GRE.HOST.sh script. 
 ```
-orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ ./anylinux-services.HUB.HOST.sh new
+orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ 
+./anylinux-services.HUB.HOST.sh new
 ```
-The Orabuntu-LXC installer runs a fully automated install.
+The Orabuntu-LXC installer runs a fully automated GRE host install.
+
+#### Validate First Few Steps of Install
+
+The Orabuntu-LXC installer runs a few checks in the first step to be sure that the SPOKEIP and HUBIP settings are correct and other settings.  Watch the first few install screens carefully to be sure the installer has been provided all the correct IP addresses and usernames for the install as shown below.
+
+When the installer is launched it may prompt for the "orabuntu" user password for sudo.  It should only prompt once for this for the entire install.  Type in the "orabuntu" user sudo password (for the default install the password is "orabuntu").
+```
+==============================================
+Script: anylinux-services.GRE.HOST.sh         
+==============================================
+
+[sudo] password for orabuntu: 
+
+```
+The installer will test the connection to the Orabuntu-LXC HUB host.  The output should look similar to that shown below, except that the HUB host will be the values of your HUB host.
+```
+==============================================
+Test sshpass to HUB Host 10.0.130.73               
+==============================================
+
+# Host 10.0.130.73 found: line 1
+/home/orabuntu/.ssh/known_hosts updated.
+Original contents retained as /home/orabuntu/.ssh/known_hosts.old
+
+[sudo] password for orabuntu: (Do NOT enter password...Wait...)
+
+Linux ip-10-0-130-73 4.4.0-1052-aws #61-Ubuntu SMP Mon Feb 12 23:05:58 UTC 2018 x86_64 x86_64 x86_64 GNU/Linux
+
+NAME       STATE   AUTOSTART GROUPS IPV4                      IPV6 
+afns1      RUNNING 0         -      10.209.53.2, 172.29.108.2 -    
+afns1-base STOPPED 0         -      -                         -    
+oel66c10   RUNNING 0         -      172.29.108.10             -    
+ora66c10   RUNNING 0         -      10.209.53.10              -    
+ora66c11   RUNNING 0         -      10.209.53.11              -    
+ora66c12   RUNNING 0         -      10.209.53.12              -    
+
+==============================================
+Done: Test sshpass to HUB Host 10.0.130.73         
+==============================================
+```
+The Orabuntu-LXC installer will show the parameters of the GRE host install.  Parameters displayed to pay close attention to are the "Switch IP (sx1)" and the "Switch IP (sw1)" parameters.  The OpenvSwitches sx1 and sw1 are assigned IP addresses by Orabuntu-LXC installer from a pool of FIXED non-DHCP addresses in the range 201-254 that is reserved for GRE host switch IP addresses.  The first Orabuntu-LXC GRE host added to an Orabuntu-LXC HUB host will have sx1 and sw1 switches ending in IP address "201" and additional Orabuntu-LXC GRE hosts added will increment up by one monotonically in the sequence {202, 203, 204,...}.  Check to be sure if adding additional GRE hosts that the next value in that sequence has been properly acquired by Orabuntu-LXC installer.  If the value is not as expected, <ctrl>+C the installer to exit and diagnose and fix the issue preventing acquisition of the correct next-available IP address for the OpenvSwitches.
+
+```
+==============================================
+Display Installation Parameters ...           
+==============================================
+
+Linux Host Flavor         = Ubuntu
+Linux Host Release        = 16.04
+Linux Host Base Release   = 16
+Oracle Container Version  = 6.6
+Oracle Container Count    = 3
+Domain1                   = urdomain1.com
+Domain2                   = urdomain2.com
+NameServer                = afns1
+OSMemRes                  = 1024
+MultiHost                 = new:Y:X:X:10.0.130.73:10.0.131.213:1420:orabuntu:orabuntu:Y:workspaces
+LxcOvsVersion             = Latest Canonical Repository Version (via apt-get)
+GRE                       = Y
+StorNet1                  = 10.210.107
+StorNet2                  = 10.211.107
+ExtrNet1                  = 172.26.11
+ExtrNet2                  = 172.27.11
+ExtrNet3                  = 192.168.19
+ExtrNet4                  = 192.168.20
+ExtrNet5                  = 192.168.21
+ExtrNet6                  = 192.168.22
+SeedNet1                  = 172.29.108
+Switch IP (sx1)           = 172.29.108.202
+BaseNet1                  = 10.209.53
+Switch IP (sw1)           = 10.209.53.202
+DistDir                   = /home/orabuntu/orabuntu-lxc-master
+SubDirName                = orabuntu
+Product                   = workspaces
+
+==============================================
+Display Installation Parameters complete.     
+==============================================
+```
