@@ -8,6 +8,8 @@ Orabuntu-LXC currently has full support for some Amazon AMI types; "full support
 The fully-supported AMI types are listed below.
 * Ubuntu Server 16.04 LTS (HVM), SSD Volume Type - ami-43a15f3e
 
+This is supported as of [Orabuntu-LXC release 6.11.1-beta AMIDE](https://github.com/gstanden/orabuntu-lxc/releases).
+
 ### Installing Orabuntu-LXC on AWS
 
 Currently the installation of Orabuntu-LXC on AWS is almost totally automated but there are a few steps required to prepare the Ubuntu 16.04 AMI for Orabuntu-LXC installation.  These preparation steps apply whether the AMI will be an Orabuntu-LXC "HUB" host or a "SPOKE" host.
