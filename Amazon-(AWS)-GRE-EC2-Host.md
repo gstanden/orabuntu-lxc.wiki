@@ -535,3 +535,4 @@ Product                   = workspaces
 Display Installation Parameters complete.     
 ==============================================
 ```
+#### The Orabuntu-LXC installer runs fully automated until completion.
