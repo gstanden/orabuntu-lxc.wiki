@@ -342,7 +342,7 @@ orabuntu@ip-10-0-131-213:~/.ssh$
 
 ##### Be sure to connect as the "orabuntu" user before doing this step.
 
-Ensure that the /home/orabuntu/.ssh/authorized_keys file on the Orabuntu-LXC HUB host contains the public key of the new Orabuntu-LXC GRE host as shown below.  In this example, ip-10-0-130-73 is the Orabuntu-LXC HUB host, and ip-10-0-139-79 is another Orabuntu-LXC GRE host that has already been installed, and ip-10-0-131-213 is the Orabuntu-LXC GRE host that we are configuring now.
+Ensure that the /home/orabuntu/.ssh/authorized_keys file on the Orabuntu-LXC HUB host contains the public key of the new Orabuntu-LXC GRE host as shown below.  The authorized_keys file on the HUB host can simply be copied to the authorized_keys file on the GRE host.  Be sure to preserve any existing keys in the authorized_keys file, if any, that were created prior to deploying Orabuntu-LXC if these are not brand new EC2 instances.  In this example, ip-10-0-130-73 is the Orabuntu-LXC HUB host, and ip-10-0-139-79 is another Orabuntu-LXC GRE host that has already been installed, and ip-10-0-131-213 is the Orabuntu-LXC GRE host that we are configuring now.
 
 The /home/orabuntu/.ssh/authorized_keys file should look like this on the Orabuntu-LXC HUB host in this example.  
 ```
