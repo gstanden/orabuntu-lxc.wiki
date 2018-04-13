@@ -138,3 +138,42 @@ Setting up bind9utils (1:9.10.3.dfsg.P4-8ubuntu1.10) ...
 Setting up unzip (6.0-20ubuntu1) ...
 ubuntu@ip-10-0-131-213:~$ 
 ```
+#### Create Orabuntu-LXC Linux Account
+```
+ubuntu@ip-10-0-131-213:~$ wget https://github.com/gstanden/orabuntu-lxc/archive/master.zip
+--2018-04-13 14:35:46--  https://github.com/gstanden/orabuntu-lxc/archive/master.zip
+Resolving github.com (github.com)... 192.30.253.112, 192.30.253.113
+Connecting to github.com (github.com)|192.30.253.112|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/gstanden/orabuntu-lxc/zip/master [following]
+--2018-04-13 14:35:47--  https://codeload.github.com/gstanden/orabuntu-lxc/zip/master
+Resolving codeload.github.com (codeload.github.com)... 192.30.253.120, 192.30.253.121
+Connecting to codeload.github.com (codeload.github.com)|192.30.253.120|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/zip]
+Saving to: ‘master.zip’
+
+master.zip                                                      [ <=>                                                                                                                                      ] 563.86K  --.-KB/s    in 0.03s   
+
+2018-04-13 14:35:47 (18.8 MB/s) - ‘master.zip’ saved [577395]
+
+ubuntu@ip-10-0-131-213:~$ unzip master.zip 
+Archive:  master.zip
+691038a8638729278b56248dc5ad7972e61b4374
+   creating: orabuntu-lxc-master/
+  inflating: orabuntu-lxc-master/COPYING  
+(output redacted for brevity)
+.
+.
+.
+  inflating: orabuntu-lxc-master/uekulele/uekulele-services-4.sh  
+  inflating: orabuntu-lxc-master/uekulele/uekulele-services-5.sh  
+ubuntu@ip-10-0-131-213:~$ cd orabuntu-lxc-master/orabuntu/
+
+ubuntu@ip-10-0-131-213:~/orabuntu-lxc-master/orabuntu$ ./orabuntu-services-0.sh
+
+ubuntu@ip-10-0-131-213:~/orabuntu-lxc-master/orabuntu$ id orabuntu
+uid=1001(orabuntu) gid=1001(orabuntu) groups=1001(orabuntu),27(sudo)
+
+ubuntu@ip-10-0-131-213:~/orabuntu-lxc-master/orabuntu$
+```
