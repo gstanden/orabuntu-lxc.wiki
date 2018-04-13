@@ -543,7 +543,11 @@ Display Installation Parameters complete.
 ```
 #### The Orabuntu-LXC installer runs fully automated until completion.
 
-The install will take 15-20 minutes.  It will run fully-automated.  NO user interactive input is required.  When the install is completed, the LXC containers on the new GRE EC2 host will be fully-networked to the LXC containers on the HUB EC2 host and on other GRE EC2 hosts, and to all the other GRE and HUB hosts themselves, and to all the Docker containers on all the hosts, which means that you can ssh into any LXC container on any EC2 host using the default password "root" and then, once logged in to the LXC container, ssh as root to any other LXC container, or host, and access any Docker container on the relevant port, on any other HUB or GRE EC2 host in the cluster.
+The install will take 15-20 minutes.  It will run fully-automated.  NO user interactive input is required. 
+
+#### Post-Install Checks
+
+When the install is completed, the LXC containers on the new GRE EC2 host will be fully-networked to the LXC containers on the HUB EC2 host and on other GRE EC2 hosts, and to all the other GRE and HUB hosts themselves, and to all the Docker containers on all the hosts, which means that you can ssh into any LXC container on any EC2 host using the default password "root" and then, once logged in to the LXC container, ssh as root to any other LXC container, or host, and access any Docker container on the relevant port, on any other HUB or GRE EC2 host in the cluster.
 
 For example, after the install described in this guide:
 
