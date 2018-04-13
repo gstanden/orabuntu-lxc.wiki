@@ -125,8 +125,8 @@ W: mdadm: /etc/mdadm/mdadm.conf defines no arrays.
 ubuntu@ip-10-0-131-213:~$ 
 ```
 #### Install packages
-
-ubuntu@ip-10-0-131-213:~ sudo apt-get -y install wget unzip net-tools bind9utils
+```
+ubuntu@ip-10-0-131-213:~$ sudo apt-get -y install wget unzip net-tools bind9utils
 Reading package lists... Done
 Building dependency tree       
 Reading state information... Done
