@@ -1,7 +1,9 @@
 ### Orabuntu-LXC on AWS
 
 Orabuntu-LXC currently has full support for some Amazon AMI types; "full support" means:
-* Orabuntu-LXC container networks can be spanned across multiple EC2 host instances
+
+* Orabuntu-LXC OpenvSwitch networks can be spanned across multiple EC2 LXC hosts
+* Docker and LXC containers and all hosts and VMs are fully networked to each other.
 * The LXC containerized DNS/DHCP is replicated every x minutes across all EC2 host instances
 * The LXC containerized DNS/DHCP replication interval is user-settable
 * The LXC containerized DNS/DHCP on any host provides DNS/DHCP for all hosts
