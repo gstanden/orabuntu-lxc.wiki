@@ -42,10 +42,11 @@ orabuntu@ip-10-0-130-73:~/.ssh$
 ```
 #### Test DNS/DHCP Replica on a GRE Host
 
-In the example below, we see how once the LXC DNS/DHCP container "afns1" was stopped on the HUB host, all Orabuntu-LXC GRE hosts lose DNS resolution services.
+In the example below, we see how once the LXC DNS/DHCP container "afns1" was stopped on the HUB host, all Orabuntu-LXC GRE hosts lose DNS resolution services.  The replication is accomplished by cronjobs which run in the LXC containerized DNS/DHCP "afns1" and also two systemd serivces, "dns-sync" and "dns-thaw" as shown below.
 
 ```
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ nslookup ora66c18
+
 ;; connection timed out; no servers could be reached
 
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ 
@@ -54,6 +55,7 @@ orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$
 
 ```
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ sudo lxc-start -n afns1
+
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ nslookup ora66c18
 Server:		127.0.0.1
 Address:	127.0.0.1#53
@@ -62,7 +64,9 @@ Name:	ora66c18.urdomain1.com
 Address: 10.209.53.17
 
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ sudo lxc-attach -n afns1
+
 root@afns1:/# service dns-sync status
+
 ● dns-sync.service
    Loaded: loaded (/etc/systemd/system/dns-sync.service; enabled; vendor preset: enabled)
    Active: active (exited) since Fri 2018-04-13 18:18:36 UTC; 17s ago
@@ -72,7 +76,9 @@ root@afns1:/# service dns-sync status
 Apr 13 18:18:36 afns1 systemd[1]: Starting dns-sync.service...
 Apr 13 18:18:36 afns1 systemd[1]: Started dns-sync.service.
 Apr 13 18:18:36 afns1 systemd[1]: Started dns-sync.service.
+
 root@afns1:/# service dns-thaw status
+
 ● dns-thaw.service
    Loaded: loaded (/etc/systemd/system/dns-thaw.service; enabled; vendor preset: enabled)
    Active: active (exited) since Fri 2018-04-13 18:18:36 UTC; 22s ago
@@ -83,6 +89,7 @@ Apr 13 18:18:52 afns1 dns-thaw.sh[88]: zone reload up-to-date
 Apr 13 18:18:52 afns1 dns-thaw.sh[88]: zone reload up-to-date
 Apr 13 18:18:52 afns1 dns-thaw.sh[88]: The zone reload and thaw was successful.
 Apr 13 18:18:52 afns1 dns-thaw.sh[88]: The zone reload and thaw was successful.
+
 root@afns1:/# exit
 exit
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$
@@ -92,6 +99,7 @@ orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$
 The DNS/DHCP container on the GRE host is now providing DNS/DHCP services to the entire Orabuntu-LXC multi-host deployment as shown below.
 
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ sudo lxc-start -n afns1
+
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ nslookup ora66c18
 Server:		127.0.0.1
 Address:	127.0.0.1#53
@@ -100,7 +108,9 @@ Name:	ora66c18.urdomain1.com
 Address: 10.209.53.17
 
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ sudo lxc-attach -n afns1
+
 root@afns1:/# service dns-sync status
+
 ● dns-sync.service
    Loaded: loaded (/etc/systemd/system/dns-sync.service; enabled; vendor preset: enabled)
    Active: active (exited) since Fri 2018-04-13 18:18:36 UTC; 17s ago
@@ -111,6 +121,7 @@ Apr 13 18:18:36 afns1 systemd[1]: Starting dns-sync.service...
 Apr 13 18:18:36 afns1 systemd[1]: Started dns-sync.service.
 Apr 13 18:18:36 afns1 systemd[1]: Started dns-sync.service.
 root@afns1:/# service dns-thaw status
+
 ● dns-thaw.service
    Loaded: loaded (/etc/systemd/system/dns-thaw.service; enabled; vendor preset: enabled)
    Active: active (exited) since Fri 2018-04-13 18:18:36 UTC; 22s ago
