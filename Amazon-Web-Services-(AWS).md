@@ -192,3 +192,85 @@ Connection to ec2-54-92-249-189.compute-1.amazonaws.com closed by remote host.
 Connection to ec2-54-92-249-189.compute-1.amazonaws.com closed.
 orabuntu@pasadena1:~/Downloads$ 
 ```
+#### Login Ubuntu EC2 Instance
+```
+orabuntu@pasadena1:~/Downloads$ ssh -i "gilkey1.pem" ubuntu@ec2-54-92-249-189.compute-1.amazonaws.com
+Welcome to Ubuntu 16.04.4 LTS (GNU/Linux 4.4.0-1052-aws x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+  Get cloud support with Ubuntu Advantage Cloud Guest:
+    http://www.ubuntu.com/business/services/cloud
+
+6 packages can be updated.
+6 updates are security updates.
+
+
+Last login: Fri Apr 13 14:08:23 2018 from 24.178.248.3
+ubuntu@ip-10-0-131-213:~$ 
+```
+#### Delete Orabuntu-LXC Git Archive
+```
+ubuntu@ip-10-0-131-213:~$ ls -lrt
+total 568
+drwxrwxr-x 7 ubuntu ubuntu   4096 Apr 12 18:52 orabuntu-lxc-master
+-rw-rw-r-- 1 ubuntu ubuntu 577395 Apr 13 14:35 master.zip
+ubuntu@ip-10-0-131-213:~$ rm -rf orabuntu-lxc-master master.zip
+ubuntu@ip-10-0-131-213:~$ ls -lrt
+total 0
+ubuntu@ip-10-0-131-213:~$
+```
+#### Connect to orabuntu user
+ubuntu@ip-10-0-131-213:~$ sudo su - orabuntu
+To run a command as administrator (user "root"), use "sudo <command>".
+See "man sudo_root" for details.
+
+orabuntu@ip-10-0-131-213:~$ 
+```
+#### Download Orabuntu-LXC Git Archive
+```
+orabuntu@ip-10-0-131-213:~$ wget https://github.com/gstanden/orabuntu-lxc/archive/master.zip
+--2018-04-13 14:51:31--  https://github.com/gstanden/orabuntu-lxc/archive/master.zip
+Resolving github.com (github.com)... 192.30.253.112, 192.30.253.113
+Connecting to github.com (github.com)|192.30.253.112|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/gstanden/orabuntu-lxc/zip/master [following]
+--2018-04-13 14:51:31--  https://codeload.github.com/gstanden/orabuntu-lxc/zip/master
+Resolving codeload.github.com (codeload.github.com)... 192.30.253.120, 192.30.253.121
+Connecting to codeload.github.com (codeload.github.com)|192.30.253.120|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 577395 (564K) [application/zip]
+Saving to: ‘master.zip’
+
+master.zip                                                  100%[=========================================================================================================================================>] 563.86K  --.-KB/s    in 0.04s   
+
+2018-04-13 14:51:31 (13.6 MB/s) - ‘master.zip’ saved [577395/577395]
+
+orabuntu@ip-10-0-131-213:~$ 
+```
+#### Unzip Orabuntu-LXC Git Archive
+```
+orabuntu@ip-10-0-131-213:~$ unzip master.zip
+Archive:  master.zip
+691038a8638729278b56248dc5ad7972e61b4374
+   creating: orabuntu-lxc-master/
+  inflating: orabuntu-lxc-master/COPYING  
+(redacted for brevity)
+.
+.
+.
+  inflating: orabuntu-lxc-master/uekulele/uekulele-services-5.sh  
+orabuntu@ip-10-0-131-213:~$ 
+```
+#### Navigate to anylinux directory
+```
+orabuntu@ip-10-0-131-213:~$ cd orabuntu-lxc-master/anylinux/
+orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ 
+
+```
+#### Install Orabuntu-LXC HUB host
+```
+orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ ./anylinux-services.HUB.HOST.sh new
+```
