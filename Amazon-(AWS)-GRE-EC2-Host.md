@@ -543,4 +543,6 @@ Display Installation Parameters complete.
 ```
 #### The Orabuntu-LXC installer runs fully automated until completion.
 
-The install will take 15-20 minutes.  It will run fully-automated.  NO user interactive input is required.
+The install will take 15-20 minutes.  It will run fully-automated.  NO user interactive input is required.  When the install is completed, the LXC containers on the new GRE EC2 host will be fully-networked to the LXC containers on the HUB EC2 host and on other GRE EC2 hosts which means that you can ssh into any LXC container on any EC2 host using the default password "root" and then, once logged in to the LXC container, ssh as root to any other LXC container on any other EC2 host in the cluster.
+
+Also, the LXC containerized DNS/DHCP is replicated every 5 minutes from the EC2 HUB host to all the EC2 GRE hosts.  The replicas of the LXC DNS/DHCP container are updated in the shutdown state.  If it is desired to have DNS/DHCP services provided by a replica of the DNS/DHCP on the HUB host, all that is required is to start the LXC DNS/DHCP container on one of the GRE EC2 hosts and it will automatically be updated instantaneously with the most up-to-date DNS Zone and DHCP lease information, current within 5 minutes by default, of the HUB host LXC DNS/DHCP container.  The 5-minute lag is user-settable and can be set by logging in to the LXC DNS/DHCP container on the HUB EC2 host, and editing the root crontab to change it from 5 minutes to the desired setting.
