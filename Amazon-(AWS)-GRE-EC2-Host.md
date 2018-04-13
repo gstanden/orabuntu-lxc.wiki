@@ -19,7 +19,7 @@ Note that in what follows below, an [an Orabuntu-LXC release](https://github.com
 
 #### AWS Knowledge Level Requirements
 
-This installation requires only a very basic knowledge of how to launch an AWS EC2 instance from the console, and then how to connect to the AWS instance over ssh using a private key file.  No other advanced knowledge of AWS is required.
+This installation requires only a very basic knowledge of how to launch an AWS EC2 instance from the console or CLI, and then how to connect to the AWS instance over ssh using a private key file.  No other advanced knowledge of AWS is required.
 
 #### Install an Orabuntu-LXC HUB host
 
