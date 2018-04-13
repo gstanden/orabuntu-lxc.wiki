@@ -13,7 +13,7 @@ Currently the installation of Orabuntu-LXC on AWS is almost totally automated bu
 
 Orabuntu-LXC has a custom AMI on the roadmap for 2018 but it is not yet available so these manual steps still need to be done.
 
-* Connect to the EC2 host
+##### Connect to the EC2 host
 
 ```
 orabuntu@pasadena1:~/Downloads$ ssh -i "gilkey1.pem" ubuntu@ec2-54-92-249-189.compute-1.amazonaws.com
