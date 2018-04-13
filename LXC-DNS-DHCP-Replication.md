@@ -45,7 +45,6 @@ orabuntu@ip-10-0-130-73:~/.ssh$
 In the example below, we see how once the LXC DNS/DHCP container "afns1" was stopped on the HUB host, all Orabuntu-LXC GRE hosts lose DNS resolution services.
 
 ```
-orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ sudo lxc-stop -n afns1
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ nslookup ora66c18
 ;; connection timed out; no servers could be reached
 
