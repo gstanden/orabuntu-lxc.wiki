@@ -1,1 +1,1 @@
-# Installing Orabuntu-LXC on Amazon Web Services (AWS)
+# Installing Orabuntu-LXC on AWS
