@@ -13,7 +13,9 @@ The fully-supported AMI types are listed below.
 
 Currently the installation of Orabuntu-LXC on AWS is almost totally automated but there are a few steps required to prepare the Ubuntu 16.04 AMI for Orabuntu-LXC installation.  These preparation steps apply whether the AMI will be an Orabuntu-LXC "HUB" host or a "SPOKE" host.
 
-Orabuntu-LXC has a custom AMI on the roadmap for 2018 but it is not yet available so these manual steps still need to be done.
+Orabuntu-LXC has a custom AMI on the roadmap for 2018 which will eliminate some of these steps, but it is not yet available so these manual steps still need to be done.
+
+Note that in what follows below, an [an Orabuntu-LXC release](https://github.com/gstanden/orabuntu-lxc/archive/6.11.1-beta.zip) can be used instead of the master branch.  If using a release, substitute the name of the release for "orabuntu-lxc-master" in the instructions below.
 
 #### Install an Orabuntu-LXC HUB host
 
