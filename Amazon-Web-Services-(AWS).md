@@ -81,7 +81,7 @@ root@ip-10-0-131-213:~# exit
 logout
 ubuntu@ip-10-0-131-213:~$ 
 ```
-* Update and upgrade the Ubuntu EC2 instance
+* Update Ubuntu EC2 instance
 ```
 ubuntu@ip-10-0-131-213:~$ sudo apt-get update
 Hit:1 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial InRelease
@@ -126,4 +126,21 @@ Fetched 25.1 MB in 4s (5,472 kB/s)
 Reading package lists... Done
 ubuntu@ip-10-0-131-213:~$ 
 ```
-
+* Upgrade Ubuntu EC2 instance
+```
+ubuntu@ip-10-0-131-213:~$ sudo apt-get upgrade
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+Calculating upgrade... Done
+The following packages have been kept back:
+  linux-aws linux-headers-aws linux-image-aws
+The following packages will be upgraded:
+  apparmor apport apt apt-transport-https apt-utils curl dpkg friendly-recovery hdparm initramfs-tools initramfs-tools-bin initramfs-tools-core isc-dhcp-client isc-dhcp-common libapparmor-perl libapparmor1 libapt-inst2.0 libapt-pkg5.0
+  libcurl3-gnutls libgcrypt20 libicu55 libpam-systemd libpci3 libplymouth4 libssl1.0.0 libsystemd0 libudev1 lshw openssl patch pciutils plymouth plymouth-theme-ubuntu-text python3-apport python3-distupgrade python3-problem-report
+  systemd systemd-sysv ubuntu-release-upgrader-core udev update-notifier-common xdg-user-dirs
+42 upgraded, 0 newly installed, 0 to remove and 3 not upgraded.
+Need to get 21.3 MB of archives.
+After this operation, 33.8 kB disk space will be freed.
+Do you want to continue? [Y/n] Y
+```
