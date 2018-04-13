@@ -86,41 +86,10 @@ ubuntu@ip-10-0-131-213:~$
 ubuntu@ip-10-0-131-213:~$ sudo apt-get update
 Hit:1 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial InRelease
 Get:2 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates InRelease [102 kB]
-Get:3 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-backports InRelease [102 kB]
-Get:4 http://security.ubuntu.com/ubuntu xenial-security InRelease [102 kB]
-Get:5 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/main Sources [868 kB]
-Get:6 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/restricted Sources [4,808 B]
-Get:7 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/universe Sources [7,728 kB]
-Get:8 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/multiverse Sources [179 kB]
-Get:9 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/universe amd64 Packages [7,532 kB]
-Get:10 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/universe Translation-en [4,354 kB]
-Get:11 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/multiverse amd64 Packages [144 kB]
-Get:12 http://security.ubuntu.com/ubuntu xenial-security/main Sources [120 kB]
-Get:13 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/multiverse Translation-en [106 kB]
-Get:14 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main Sources [304 kB]     
-Get:15 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/restricted Sources [2,524 B]
-Get:16 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/universe Sources [200 kB]
-Get:17 http://security.ubuntu.com/ubuntu xenial-security/restricted Sources [2,116 B]
-Get:18 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/multiverse Sources [7,944 B]
-Get:19 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 Packages [755 kB]
-Get:20 http://security.ubuntu.com/ubuntu xenial-security/universe Sources [63.5 kB]
-Get:21 http://security.ubuntu.com/ubuntu xenial-security/multiverse Sources [1,516 B]     
-Get:22 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main Translation-en [313 kB]
-Get:23 http://security.ubuntu.com/ubuntu xenial-security/main amd64 Packages [473 kB] 
-Get:24 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/universe amd64 Packages [620 kB]
-Get:25 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/universe Translation-en [250 kB]
-Get:26 http://security.ubuntu.com/ubuntu xenial-security/main Translation-en [204 kB] 
-Get:27 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/multiverse amd64 Packages [16.2 kB]
-Get:28 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/multiverse Translation-en [8,076 B]
-Get:29 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-backports/main Sources [3,432 B]
-Get:30 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-backports/universe Sources [5,816 B]
-Get:31 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-backports/main amd64 Packages [4,836 B]
-Get:32 http://security.ubuntu.com/ubuntu xenial-security/universe amd64 Packages [341 kB]
-Get:33 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-backports/main Translation-en [3,220 B]
-Get:34 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-backports/universe amd64 Packages [7,104 B]
-Get:35 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-backports/universe Translation-en [3,844 B]
-Get:36 http://security.ubuntu.com/ubuntu xenial-security/universe Translation-en [128 kB]
-Get:37 http://security.ubuntu.com/ubuntu xenial-security/multiverse amd64 Packages [3,208 B]
+(redacted for brevity)
+.
+.
+.
 Get:38 http://security.ubuntu.com/ubuntu xenial-security/multiverse Translation-en [1,408 B]
 Fetched 25.1 MB in 4s (5,472 kB/s)             
 Reading package lists... Done
