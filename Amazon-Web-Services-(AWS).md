@@ -1,4 +1,4 @@
-# Orabuntu-LXC on AWS
+## Orabuntu-LXC on AWS
 
 Orabuntu-LXC currently has full support for some Amazon AMI types; "full support" means:
 * Orabuntu-LXC container networks can be spanned across multiple EC2 host instances
