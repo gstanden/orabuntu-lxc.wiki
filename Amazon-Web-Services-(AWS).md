@@ -223,6 +223,7 @@ total 0
 ubuntu@ip-10-0-131-213:~$
 ```
 #### Connect to orabuntu user
+```
 ubuntu@ip-10-0-131-213:~$ sudo su - orabuntu
 To run a command as administrator (user "root"), use "sudo <command>".
 See "man sudo_root" for details.
