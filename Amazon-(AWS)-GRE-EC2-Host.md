@@ -552,36 +552,50 @@ For example, after the install described in this guide:
 Orabuntu-LXC Ubuntu Linux 16.04 complete.         
 ==============================================
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ sudo lxc-ls -f
+
 NAME       STATE   AUTOSTART GROUPS IPV4          IPV6 
 afns1      STOPPED 0         -      -             -    
 afns1-base STOPPED 0         -      -             -    
 oel66c12   RUNNING 0         -      172.29.108.12 -    
 ora66c16   RUNNING 0         -      10.209.53.16  -    
 ora66c17   RUNNING 0         -      10.209.53.18  -    
-ora66c18   RUNNING 0         -      10.209.53.17  -    
+ora66c18   RUNNING 0         -      10.209.53.17  -   
+ 
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ ssh root@ora66c18
+
 Warning: Permanently added the RSA host key for IP address '10.209.53.17' to the list of known hosts.
 root@ora66c18's password: 
 Last login: Fri Apr 13 12:13:25 2018 from 10.209.53.202
+
 [root@ora66c18 ~]# ssh ora66c15
+
 The authenticity of host 'ora66c15 (10.209.53.15)' can't be established.
 RSA key fingerprint is e9:5a:43:81:dc:5e:a2:65:1a:7e:9f:5f:22:d7:3d:17.
 Are you sure you want to continue connecting (yes/no)? yes
 Warning: Permanently added 'ora66c15,10.209.53.15' (RSA) to the list of known hosts.
 root@ora66c15's password: 
 Last login: Thu Apr 12 15:57:27 2018 from 10.209.53.201
+
 [root@ora66c15 ~]# ssh ora66c10
+
 root@ora66c10's password: 
 Last login: Fri Apr 13 00:52:23 2018 from 10.209.53.15
+
 [root@ora66c10 ~]# exit
+
 logout
 Connection to ora66c10 closed.
+
 [root@ora66c15 ~]# exit
+
 logout
 Connection to ora66c15 closed.
+
 [root@ora66c18 ~]# exit
+
 logout
 Connection to ora66c18 closed.
+
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$
 ```
 
