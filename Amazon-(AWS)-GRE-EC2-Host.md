@@ -542,3 +542,5 @@ Display Installation Parameters complete.
 ==============================================
 ```
 #### The Orabuntu-LXC installer runs fully automated until completion.
+
+The install will take 15-20 minutes.  It will run fully-automated.  NO user interactive input is required.
