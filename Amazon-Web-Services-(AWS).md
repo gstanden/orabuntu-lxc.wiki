@@ -3,7 +3,7 @@
 Orabuntu-LXC currently has full support for some Amazon AMI types; "full support" means:
 * Orabuntu-LXC container networks can be spanned across multiple EC2 host instances
 * The LXC containerized DNS/DHCP is replicated every x minutes across all EC2 host instances
-* The LXC containerized DNS/DHCP on any EC2 host can provide DNS/DHCP for all hosts in the cluster
+* The LXC containerized DNS/DHCP on any EC2 host provides DNS/DHCP for all EC2 LXC hosts
 
 The fully-supported AMI types are listed below.
 * Ubuntu Server 16.04 LTS (HVM), SSD Volume Type - ami-43a15f3e
