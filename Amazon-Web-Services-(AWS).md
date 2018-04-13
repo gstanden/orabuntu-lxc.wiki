@@ -289,6 +289,9 @@ orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$
 
 ```
 #### Install Orabuntu-LXC HUB host
+
+The Orabuntu-LXC HUB host is the first install in any Orabuntu-LXC deployment. 
 ```
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ ./anylinux-services.HUB.HOST.sh new
 ```
+The Orabuntu-LXC installer runs a fully automated install.
