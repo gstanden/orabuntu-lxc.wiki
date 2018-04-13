@@ -64,7 +64,7 @@ ubuntu@ip-10-0-131-213:~$ sudo vi /etc/hosts
 sudo: unable to resolve host ip-10-0-131-213: Connection timed out
 ubuntu@ip-10-0-131-213:~$ cat /etc/hosts
 127.0.0.1 localhost
-10.0.131.213	ip-10-0-131-213   ##### <-- This line has been added
+10.0.131.213	ip-10-0-131-213   <-- This line has been added
 # The following lines are desirable for IPv6 capable hosts
 ::1 ip6-localhost ip6-loopback
 fe00::0 ip6-localnet
