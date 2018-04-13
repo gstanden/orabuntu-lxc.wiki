@@ -74,14 +74,14 @@ ff02::2 ip6-allrouters
 ff02::3 ip6-allhosts
 ubuntu@ip-10-0-131-213:~$ 
 ```
-* Retest the "sudo" command to verify warning gone
+#### Retest the "sudo" command to verify warning gone
 ```
 ubuntu@ip-10-0-131-213:~$ sudo su -
 root@ip-10-0-131-213:~# exit
 logout
 ubuntu@ip-10-0-131-213:~$ 
 ```
-* Update Ubuntu EC2 instance
+#### Update Ubuntu EC2 instance
 ```
 ubuntu@ip-10-0-131-213:~$ sudo apt-get update
 Hit:1 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial InRelease
@@ -126,7 +126,7 @@ Fetched 25.1 MB in 4s (5,472 kB/s)
 Reading package lists... Done
 ubuntu@ip-10-0-131-213:~$ 
 ```
-* Upgrade Ubuntu EC2 instance
+#### Upgrade Ubuntu EC2 instance
 ```
 ubuntu@ip-10-0-131-213:~$ sudo apt-get upgrade
 Reading package lists... Done
