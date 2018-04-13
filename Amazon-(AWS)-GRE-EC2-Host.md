@@ -426,7 +426,7 @@ orabuntu@ip-10-0-131-213:~$ cd orabuntu-lxc-master/anylinux/
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ vi anylinux-services.GRE.HOST.sh
 ```
 
-The edits required in the anylinux-services.GRE.HOST file are the SPOKEIP and the HUBIP.  In this example, the values to be put in the file are as shown below.
+The edits required in the anylinux-services.GRE.HOST file are the SPOKEIP and the HUBIP.  In this example, the values to be put in the file are as shown below.  Side note also that by default, this file sets the "orabuntu" user password to "orabuntu".  This is also configurable.  If changing the "orabuntu" user password to a non-default value, be sure to change it here in this file, and on both hosts, the HUB host and the GRE host.
 
 ```
 if [ -z $2 ]
