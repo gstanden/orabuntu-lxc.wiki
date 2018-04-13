@@ -16,6 +16,10 @@ Orabuntu-LXC has a custom AMI on the roadmap for 2018 but it is not yet availabl
 
 Note that in what follows below, an [an Orabuntu-LXC release](https://github.com/gstanden/orabuntu-lxc/archive/6.11.1-beta.zip) can be used instead of the master branch.  If using a release, substitute the name of the release for "orabuntu-lxc-master" in the instructions below.
 
+#### AWS Knowledge Level Requirements
+
+This installation requires only a very basic knowledge of how to launch an AWS EC2 instance from the console or CLI, and then how to connect to the AWS instance over ssh using a private key file.  No other advanced knowledge of AWS is required.
+
 #### Connect to the EC2 host
 
 ```
