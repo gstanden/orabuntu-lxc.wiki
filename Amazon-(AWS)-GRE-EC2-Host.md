@@ -16,9 +16,9 @@ Orabuntu-LXC has a custom AMI on the roadmap for 2018 but it is not yet availabl
 
 #### Install an Orabuntu-LXC HUB host
 
-First install an Orabuntu-LXC HUB host following the instructions [here](https://github.com/gstanden/orabuntu-lxc/wiki/Amazon-(AWS)-HUB-EC2-Host).
+First install an Orabuntu-LXC HUB host following [the instructions here](https://github.com/gstanden/orabuntu-lxc/wiki/Amazon-(AWS)-HUB-EC2-Host).
 
-#### Connect to the EC2 host
+#### Connect to the GRE EC2 host
 
 ```
 orabuntu@pasadena1:~/Downloads$ ssh -i "gilkey1.pem" ubuntu@ec2-54-92-249-189.compute-1.amazonaws.com
@@ -285,6 +285,51 @@ Archive:  master.zip
   inflating: orabuntu-lxc-master/uekulele/uekulele-services-5.sh  
 orabuntu@ip-10-0-131-213:~$ 
 ```
+#### Create Orabuntu User RSA key
+```
+orabuntu@ip-10-0-131-213:~$ pwd
+/home/orabuntu
+orabuntu@ip-10-0-131-213:~$ ssh-keygen -t rsa
+Generating public/private rsa key pair.
+Enter file in which to save the key (/home/orabuntu/.ssh/id_rsa): 
+Created directory '/home/orabuntu/.ssh'.
+Enter passphrase (empty for no passphrase): 
+Enter same passphrase again: 
+Your identification has been saved in /home/orabuntu/.ssh/id_rsa.
+Your public key has been saved in /home/orabuntu/.ssh/id_rsa.pub.
+The key fingerprint is:
+SHA256:VEeECBgDepvTN9xiSnxcDGDeBO0kgof5wrv0gLCH8aE orabuntu@ip-10-0-131-213
+The key's randomart image is:
++---[RSA 2048]----+
+| +..**+. ..++    |
+|+.ooo+oo....     |
+|oo...+. +        |
+|+oo= o.+         |
+|oB=.+ O S        |
+|E+oo = o         |
+|..+ .            |
+| . .             |
+|                 |
++----[SHA256]-----+
+orabuntu@ip-10-0-131-213:~$ 
+
+```
+#### Copy Public Key from GRE Host
+```
+orabuntu@ip-10-0-131-213:~$ cd .ssh
+orabuntu@ip-10-0-131-213:~/.ssh$ cat id_rsa.pub 
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDcFcs3WFODU2vkkUAOFJ/xO/C5saZk8U3d35YVFEkJ9u+na8YIyfDidO8Hlrw3nLv7zixNowmwFgsRtHCQ4Bv5mYU2enzICt7YYBJQfeDT+1rYG4MkZs/4z5pMXj2G8aUMpY3vpwD+KeP4ig+hWsIW44LainZE/RA2UyxVkFey8JBg1DRULHSX2XbDrvXfGvd1jIoU8GzGEQJW+9A5gYTHNqJ2aYvkMfemm9hrt1KhC4HhfwjxV0i3oyO9IdWzn7DgrCWUJQFYEILDz+SsQqoEd0WUFT7SOR8PvcG88A/zkqwwKdPLlkpESILTKX2Uu8oLzk0zYPgYwJYipLyM7ge5 orabuntu@ip-10-0-131-213
+orabuntu@ip-10-0-131-213:~/.ssh$ 
+```
+#### Create Authorized Keys File
+```
+Ensure that the /home/orabuntu/.ssh/authorized_keys file on the Orabuntu-LXC HUB host contains the public key of the new Orabuntu-LXC GRE host as shown below.  In this example, ip-10-0-130-73 is the Orabuntu-LXC HUB host, and ip-10-0-139-79 is another Orabuntu-LXC GRE host that has already been installed, and ip-10-0-131-213 is the Orabuntu-LXC GRE host that we are configuring now.
+
+The /home/orabuntu/.ssh/authorized_keys file should look like this on the Orabuntu-LXC HUB host in this example.  
+```
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDXr3kmB8Zju1wACl4tGTYTQKHBr0VfuBlFBin6AfROfP4WRN/4B1NUn3L676L9EuAL8/G+sw8xr0J1zg0whBVUPJ06e8VVoCKoOJfkIiE+dc2qR5bwNTc/kVuzzSgdC9bJnf07Pdetf9x6a9gzBsMrn4fIiil7SqhDaLoaAdC4hbrXCsgDL2JE9P3FyWgArVEel8XmXcDVUl/n9Bbxo3F8Yv0TPx++jQZutjYa126EFAF/Eejfo5Qsa7q9zg2/zBe1uSoP5/MgncQkQP7ZV2SDG2KKzNAtUSHZsKUibn0+POlB/ZQzE3Gj0nm0T8sIKEZs7PCprO/ri+925z4x8E+b orabuntu@ip-10-0-130-73
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDHlWvEGL5Nr5sVMTrZfxsyOC6jwNmHvOJW5xq5cvcE7eV+9iRxhyRruT99LnIERXycB52Cmbr37aOD4gQfNrcMGMV5VKQiqbFUVKtZPXFy+AGWPs/HLJxSS5PLW45fcRgR5sOnQNv7GYApUKGLWfc0cxDbmcduJdoJUUUoNZjla/gKMReqtjMtXzh0x+I2TyCH2pBZX658RR3jw9SCziCbqKavPanSPl0U0d/IbbYUYugpgwD/dRWQR0r7o1pZQgBXAfpVHckanjxlH/okz6mksjmf6IMTaqX74fvLrtg5t99d47oHMG9VGvrQlBiyUEGQDhKLENz7wFOR8E/k5vfD orabuntu@ip-10-0-139-79
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDcFcs3WFODU2vkkUAOFJ/xO/C5saZk8U3d35YVFEkJ9u+na8YIyfDidO8Hlrw3nLv7zixNowmwFgsRtHCQ4Bv5mYU2enzICt7YYBJQfeDT+1rYG4MkZs/4z5pMXj2G8aUMpY3vpwD+KeP4ig+hWsIW44LainZE/RA2UyxVkFey8JBg1DRULHSX2XbDrvXfGvd1jIoU8GzGEQJW+9A5gYTHNqJ2aYvkMfemm9hrt1KhC4HhfwjxV0i3oyO9IdWzn7DgrCWUJQFYEILDz+SsQqoEd0WUFT7SOR8PvcG88A/zkqwwKdPLlkpESILTKX2Uu8oLzk0zYPgYwJYipLyM7ge5 orabuntu@ip-10-0-131-213
 #### Navigate to anylinux directory
 ```
 orabuntu@ip-10-0-131-213:~$ cd orabuntu-lxc-master/anylinux/
