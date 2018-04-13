@@ -13,7 +13,7 @@ Currently the installation of Orabuntu-LXC on AWS is almost totally automated bu
 
 Orabuntu-LXC has a custom AMI on the roadmap for 2018 but it is not yet available so these manual steps still need to be done.
 
-##### Connect to the EC2 host
+#### Connect to the EC2 host
 
 ```
 orabuntu@pasadena1:~/Downloads$ ssh -i "gilkey1.pem" ubuntu@ec2-54-92-249-189.compute-1.amazonaws.com
@@ -47,7 +47,7 @@ See "man sudo_root" for details.
 
 ubuntu@ip-10-0-131-213:~$ 
 ```
-* Edit /etc/hosts
+#### Edit /etc/hosts
 
 The /etc/hosts file on Ubuntu needs an additional entry for the host itself or else it causes the warnings as shown below when using the "sudo" command.
 
