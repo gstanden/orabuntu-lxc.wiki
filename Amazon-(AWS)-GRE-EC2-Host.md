@@ -496,7 +496,12 @@ ora66c12   RUNNING 0         -      10.209.53.12              -
 Done: Test sshpass to HUB Host 10.0.130.73         
 ==============================================
 ```
-The Orabuntu-LXC installer will show the parameters of the GRE host install.  Parameters displayed to pay close attention to are the "Switch IP (sx1)" and the "Switch IP (sw1)" parameters.  The OpenvSwitches sx1 and sw1 are assigned IP addresses by Orabuntu-LXC installer from a pool of FIXED non-DHCP addresses in the range 201-254 that is reserved for GRE host switch IP addresses.  The first Orabuntu-LXC GRE host added to an Orabuntu-LXC HUB host will have sx1 and sw1 switches ending in IP address "201" and additional Orabuntu-LXC GRE hosts added will increment up by one monotonically in the sequence {202, 203, 204,...}.  Check to be sure if adding additional GRE hosts that the next value in that sequence has been properly acquired by Orabuntu-LXC installer.  If the value is not as expected, ctrl+C to exit the installer and diagnose and fix the issue preventing acquisition of the correct next-available IP address for the OpenvSwitches, and then re-run the installer.
+The Orabuntu-LXC installer will show the parameters of the GRE host install.  Parameters displayed to pay close attention to are the:
+
+* Switch IP (sx1)
+* Switch IP (sw1)
+
+parameters.  The OpenvSwitches sx1 and sw1 are assigned IP addresses by Orabuntu-LXC installer from a pool of FIXED non-DHCP addresses in the range 201-254 that is reserved for GRE host switch IP addresses.  The first Orabuntu-LXC GRE host added to an Orabuntu-LXC HUB host will have sx1 and sw1 switches ending in IP address "201" and additional Orabuntu-LXC GRE hosts added will increment up by one monotonically in the sequence {202, 203, 204,...}.  Check to be sure if adding additional GRE hosts that the next value in that sequence has been properly acquired by Orabuntu-LXC installer.  If the value is not as expected, ctrl+C to exit the installer and diagnose and fix the issue preventing acquisition of the correct next-available IP address for the OpenvSwitches, and then re-run the installer.
 
 ```
 ==============================================
