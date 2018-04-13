@@ -342,13 +342,13 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDcFcs3WFODU2vkkUAOFJ/xO/C5saZk8U3d35YVFEkJ
 
 ##### Be sure to connect as the "orabuntu" user before doing this step.
 
-Copy the authorized_keys file from the HUB host to the new GRE host.  The /home/orabuntu/.ssh/authorized_keys file should look like this on the Orabuntu-LXC HUB host in this example. The keys can just be manually cut and pasted from one terminal window (HUB host) to the other terminal window (GRE host).
+Copy the authorized_keys file from the HUB host to the new GRE host.  The /home/orabuntu/.ssh/authorized_keys file should look like this on the Orabuntu-LXC HUB host in this example. The keys can just be manually cut and pasted from the authorized_keys file in one terminal window (HUB host) to the authorized_keys file in another terminal window (GRE host) open in a text editor.
 
 #### Test No-Password SSH between HUB and GRE hosts
 
 ##### Be sure to connect as the "orabuntu" user before doing this step.
 
-Run the "sudo lxc-ls -f" command on each host to help verify the current status of each host.  On the Orabuntu-LXC HUB host there will be an existing install of LXC containers, while on the new GRE host LXC will not yet be installed.
+Run the "sudo lxc-ls -f" command on each host to help verify the current status of each host.  On the Orabuntu-LXC HUB host there will be an existing install of LXC containers, while on the new GRE host LXC will not yet be installed.  This helps to verify that the roles of the hosts are correct.
 ```
 orabuntu@ip-10-0-131-213:~$ sudo lxc-ls -f
 sudo: lxc-ls: command not found
@@ -418,6 +418,27 @@ orabuntu@ip-10-0-131-213:~$ cd orabuntu-lxc-master/anylinux/
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ 
 
 ```
+#### Edit the anylinux-services.GRE.HOST.sh file
+
+The edits required in the anylinux-services.GRE.HOST file are the SPOKEIP and the HUBIP.  In this example, the values to be put in the file are as shown below.
+```
+if [ -z $2 ]
+then
+        SPOKEIP='lan.ip.this.host'
+        SPOKEIP=10.0.131.213
+else
+        SPOKEIP=$2
+fi
+
+if [ -z $3 ]
+then
+        HUBIP='lan.ip.hub.host'
+        HUBIP=10.0.130.73
+else
+        HUBIP=$3
+fi
+```
+
 #### Install Orabuntu-LXC HUB host
 
 The Orabuntu-LXC HUB host is the first install in any Orabuntu-LXC deployment. 
