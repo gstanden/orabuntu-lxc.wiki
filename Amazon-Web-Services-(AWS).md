@@ -74,5 +74,11 @@ ff02::2 ip6-allrouters
 ff02::3 ip6-allhosts
 ubuntu@ip-10-0-131-213:~$ 
 ```
-
+* Retest the "sudo" command to verify warning gone
+```
+ubuntu@ip-10-0-131-213:~$ sudo su -
+root@ip-10-0-131-213:~# exit
+logout
+ubuntu@ip-10-0-131-213:~$ 
+```
 
