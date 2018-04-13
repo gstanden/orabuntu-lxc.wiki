@@ -174,11 +174,11 @@ Archive:  master.zip
   inflating: orabuntu-lxc-master/uekulele/uekulele-services-5.sh  
 ubuntu@ip-10-0-131-213:~$ cd orabuntu-lxc-master/orabuntu/
 ```
-### Create Orabuntu-LXC User
+#### Create Orabuntu-LXC User
 ```
 ubuntu@ip-10-0-131-213:~/orabuntu-lxc-master/orabuntu$ ./orabuntu-services-0.sh
 ```
-### Verify Orabuntu-LXC User
+#### Verify Orabuntu-LXC User
 ```
 ubuntu@ip-10-0-131-213:~/orabuntu-lxc-master/orabuntu$ id orabuntu
 uid=1001(orabuntu) gid=1001(orabuntu) groups=1001(orabuntu),27(sudo)
