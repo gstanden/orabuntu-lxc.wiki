@@ -4,6 +4,15 @@ Orabuntu-LXC includes an LXC containerized DNS/DHCP.  The LXC containerized DNS/
 
 When a replica LXC DNS/DHCP container is needed, such as when a host is detached from the network of the Orabuntu-LXC cluster, or when the HUB host LXC DNS/DHCP container is shutdown, it can be started and will be up-to-date as of the last x minutes (default is 5 minutes) with the latest zone and lease updates.  The replication interval is set in the cronjob owned by root inside the LXC DNS/DHCP container on the HUB host.
 
+#### Replication Cronjob in LXC DNS/DHCP Container
+
+The replication interval is set to 5 minutes by default, but can be dialed down to any value which is not lower than the time it takes to execute the replication (to avoid replication jobs "stepping on each other").  The replication job occurs in a few seconds, so this job can probably be dialed down to 1 minute or even 30 seconds or possible lower in very dynamic DNS/DHCP environments.
+
+```
+# m h  dom mon dow   command
+*/5 * * * * /root/ns_backup.start.sh > /tmp/ns_backup.log 2>&1
+root@afns1:/# 
+```
 In this sense it is a master-master type replication, except that at any given time, only one LXC DNS/DHCP container should be running in the Orabuntu-LXC cluster.
 
 An example of the replicated LXC DNS/DHCP container is shown below.
