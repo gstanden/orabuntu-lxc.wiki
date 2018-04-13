@@ -18,6 +18,10 @@ This is supported as of [Orabuntu-LXC release 6.11.1-beta AMIDE](https://github.
 
 This installation requires only a very basic knowledge of how to launch an AWS EC2 instance from the console or CLI, and then how to connect to the AWS instance over ssh using a private key file.  No other advanced knowledge of AWS is required.
 
+#### AWS System Requirements
+
+The EC2 instances that will belong to the Orabuntu-LXC federation of systems must be able to ping each other and must be able to pass traffic over port 22 SSH among themselves.
+
 ### Installing Orabuntu-LXC on AWS
 
 Currently the installation of Orabuntu-LXC on AWS is almost totally automated but there are a few steps required to prepare the Ubuntu 16.04 AMI for Orabuntu-LXC installation.  These preparation steps apply whether the AMI will be an Orabuntu-LXC "HUB" host or an Orabuntu-LXC "SPOKE" host.
