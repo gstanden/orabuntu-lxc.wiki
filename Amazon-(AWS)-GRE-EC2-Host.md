@@ -318,6 +318,8 @@ orabuntu@ip-10-0-131-213:~$
 
 ```
 #### Copy Public Key from GRE Host
+
+##### Be sure to connect as the "orabuntu" user before doing this step.
 ```
 orabuntu@ip-10-0-131-213:~$ cd .ssh
 orabuntu@ip-10-0-131-213:~/.ssh$ cat id_rsa.pub 
@@ -338,11 +340,77 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDcFcs3WFODU2vkkUAOFJ/xO/C5saZk8U3d35YVFEkJ
 ```
 #### Create Authorized Keys File on GRE host
 
+##### Be sure to connect as the "orabuntu" user before doing this step.
+
 Copy the authorized_keys file from the HUB host to the new GRE host.  The /home/orabuntu/.ssh/authorized_keys file should look like this on the Orabuntu-LXC HUB host in this example. The keys can just be manually cut and pasted from one terminal window (HUB host) to the other terminal window (GRE host).
 
-### Test No-Password SSH between HUB and GRE hosts
+#### Test No-Password SSH between HUB and GRE hosts
 
-Be sure to connect as the orabuntu user for this test.
+##### Be sure to connect as the "orabuntu" user before doing this step.
+
+Run the "sudo lxc-ls -f" command on each host to help verify the current status of each host.  On the Orabuntu-LXC HUB host there will be an existing install of LXC containers, while on the new GRE host LXC will not yet be installed.
+```
+orabuntu@ip-10-0-131-213:~$ sudo lxc-ls -f
+sudo: lxc-ls: command not found
+orabuntu@ip-10-0-131-213:~$ ssh 10.0.130.73
+Welcome to Ubuntu 16.04.4 LTS (GNU/Linux 4.4.0-1052-aws x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+  Get cloud support with Ubuntu Advantage Cloud Guest:
+    http://www.ubuntu.com/business/services/cloud
+
+0 packages can be updated.
+0 updates are security updates.
+
+
+*** System restart required ***
+Last login: Fri Apr 13 15:21:51 2018 from 10.0.131.213
+orabuntu@ip-10-0-130-73:~$ sudo lxc-ls -f
+[sudo] password for orabuntu: 
+NAME       STATE   AUTOSTART GROUPS IPV4                      IPV6 
+afns1      RUNNING 0         -      10.209.53.2, 172.29.108.2 -    
+afns1-base STOPPED 0         -      -                         -    
+oel66c10   RUNNING 0         -      172.29.108.10             -    
+ora66c10   RUNNING 0         -      10.209.53.10              -    
+ora66c11   RUNNING 0         -      10.209.53.11              -    
+ora66c12   RUNNING 0         -      10.209.53.12              -    
+orabuntu@ip-10-0-130-73:~$ ssh 10.0.131.213
+Welcome to Ubuntu 16.04.4 LTS (GNU/Linux 4.4.0-1052-aws x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+  Get cloud support with Ubuntu Advantage Cloud Guest:
+    http://www.ubuntu.com/business/services/cloud
+
+6 packages can be updated.
+6 updates are security updates.
+
+
+
+The programs included with the Ubuntu system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+orabuntu@ip-10-0-131-213:~$ sudo lxc-ls -f
+[sudo] password for orabuntu: 
+sudo: lxc-ls: command not found
+orabuntu@ip-10-0-131-213:~$ exit
+logout
+Connection to 10.0.131.213 closed.
+orabuntu@ip-10-0-130-73:~$ exit
+logout
+Connection to 10.0.130.73 closed.
+orabuntu@ip-10-0-131-213:~$ 
+```
+
 #### Navigate to anylinux directory
 ```
 orabuntu@ip-10-0-131-213:~$ cd orabuntu-lxc-master/anylinux/
