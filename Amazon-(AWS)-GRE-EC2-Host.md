@@ -17,6 +17,10 @@ Orabuntu-LXC has a custom AMI on the roadmap for 2018 which will eliminate some 
 
 Note that in what follows below, an [an Orabuntu-LXC release](https://github.com/gstanden/orabuntu-lxc/archive/6.11.1-beta.zip) can be used instead of the master branch.  If using a release, substitute the name of the release for "orabuntu-lxc-master" in the instructions below.
 
+#### AWS Knowledge Level Requirements
+
+This installation requires only a very basic knowledge of how to launch an AWS EC2 instance from the console, and then how to connect to the AWS instance over ssh using a private key file.  No other advanced knowledge of AWS is required.
+
 #### Install an Orabuntu-LXC HUB host
 
 First install an Orabuntu-LXC HUB host following [the instructions here](https://github.com/gstanden/orabuntu-lxc/wiki/Amazon-(AWS)-HUB-EC2-Host).
