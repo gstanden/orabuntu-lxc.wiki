@@ -141,6 +141,7 @@ ubuntu@ip-10-0-131-213:~$
 #### Create Orabuntu-LXC Linux Account
 ```
 ubuntu@ip-10-0-131-213:~$ wget https://github.com/gstanden/orabuntu-lxc/archive/master.zip
+
 --2018-04-13 14:35:46--  https://github.com/gstanden/orabuntu-lxc/archive/master.zip
 Resolving github.com (github.com)... 192.30.253.112, 192.30.253.113
 Connecting to github.com (github.com)|192.30.253.112|:443... connected.
