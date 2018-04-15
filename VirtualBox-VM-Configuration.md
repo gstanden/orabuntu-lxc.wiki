@@ -110,7 +110,7 @@ If the current user has SUDO ALL privileges then that user can be used for the i
 
 (file header redacted for brevity)
 USERNAME=orabuntu
-PASSWORD=denverhi
+PASSWORD=orabuntu
 sudo useradd -m -p $(openssl passwd -1 ${PASSWORD}) -s /bin/bash -G wheel ${USERNAME}
 sudo mkdir -p  /home/${USERNAME}/Downloads /home/${USERNAME}/Manage-Orabuntu
 sudo chown orabuntu:orabuntu /home/${USERNAME}/Manage-Orabuntu
