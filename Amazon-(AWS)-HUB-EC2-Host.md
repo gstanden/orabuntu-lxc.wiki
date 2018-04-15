@@ -311,3 +311,7 @@ The Orabuntu-LXC HUB host is the first install in any Orabuntu-LXC deployment.
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ ./anylinux-services.HUB.HOST.sh new
 ```
 The Orabuntu-LXC installer runs a fully automated install.
+
+#### Add Additional EC2 Hosts to Orabuntu-LXC Federation
+
+Now the an Orabuntu-LXC HUB host is active, additional Orabuntu-LXC EC2 GRE hosts can be added [using these instructions.](https://github.com/gstanden/orabuntu-lxc/wiki/Amazon-(AWS)-GRE-EC2-Host)
