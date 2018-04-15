@@ -105,7 +105,7 @@ orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$
 ```
 #### Check DNS Resolution on Orabuntu-LXC HUB Host
 
-The DNS/DHCP container on the GRE host is now providing DNS/DHCP services to the entire Orabuntu-LXC multi-host deployment as shown below.
+The DNS/DHCP container on the GRE host is now providing DNS/DHCP services to the entire Orabuntu-LXC multi-host federation of EC2 hosts as shown below.
 ```
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ sudo lxc-start -n afns1
 
