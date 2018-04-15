@@ -4,7 +4,7 @@ Orabuntu-lxc is container deployment automation turnkey solution software that h
 
 * Supports Oracle Linux, Fedora Linux, RedHat Linux, CentOS Linux, and Ubuntu Linux
 * Deploys a HSC (High-Speed Computing) Linux containers on OpenvSwitch infrastructure.
-* Creates pre-requisites-ready Oracle Linux (OL) Versions OEL5, OEL6 and OEL7 LXC Containers
+* Creates pre-requisites-ready Oracle Linux (OL) Versions OL5, OL6 and OL7 LXC Containers
 * Creates an OpenvSwitch networking backbone with built-in VLAN support
 * Uses DHCP integrated with BIND9 to deliver DHCP public addresses
 * Allows use of any IP address range, any domain name, and can be installed from any user account with SUDO ALL
