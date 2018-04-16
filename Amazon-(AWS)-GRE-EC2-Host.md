@@ -22,6 +22,8 @@ This installation requires only a very basic knowledge of how to launch an AWS E
 
 The AWS EC2 instances that will belong to the Orabuntu-LXC federation of EC2 instances must be able to ping each other and must be able to pass traffic over port 22 SSH among themselves.
 
+An Orabuntu-LXC HUB host must already be installed and running on EC2 before installing additional EC2 GRE hosts.
+
 ### Installing Orabuntu-LXC on AWS
 
 Currently the installation of Orabuntu-LXC on AWS is almost totally automated but there are a few steps required to prepare the Ubuntu 16.04 AMI for Orabuntu-LXC installation.  These preparation steps apply whether the AMI will be an Orabuntu-LXC "HUB" host or an Orabuntu-LXC "SPOKE" host.
