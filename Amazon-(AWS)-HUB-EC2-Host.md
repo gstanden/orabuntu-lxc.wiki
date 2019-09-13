@@ -12,7 +12,7 @@ Orabuntu-LXC currently has full support for some Amazon AMI types; "full support
 
 * Ubuntu Server 16.04 LTS (HVM), SSD Volume Type - ami-43a15f3e (free-tier t2.micro)
 
-This is supported as of [Orabuntu-LXC release 6.11.1-beta AMIDE](https://github.com/gstanden/orabuntu-lxc/releases).
+This is supported as of [Orabuntu-LXC release 6.12.2-beta AMIDE](https://github.com/gstanden/orabuntu-lxc/releases).
 
 #### AWS Knowledge Level Requirements
 
