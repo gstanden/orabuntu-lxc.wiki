@@ -505,6 +505,14 @@ Archive:  6.12.7-beta.zip
   inflating: orabuntu-lxc-6.12.7-beta/uekulele/uekulele-services-5.sh  
 orabuntu@ip-10-0-138-77:~/Downloads$ 
 ```
+#### Move orabuntu-password.txt file
+```
+orabuntu@ip-10-0-138-77:~/Downloads/orabuntu-lxc-6.12.7-beta$ sudo chown -R orabuntu:orabuntu installs/logs
+[sudo] password for orabuntu: 
+orabuntu@ip-10-0-138-77:~/Downloads/orabuntu-lxc-6.12.7-beta$ cd
+orabuntu@ip-10-0-138-77:~$ mv orabuntu-password.txt ./Downloads/orabuntu-lxc-6.12.7-beta/installs/logs/.
+orabuntu@ip-10-0-138-77:~$
+```
 #### Navigate to anylinux directory
 ```
 orabuntu@ip-10-0-138-77:~/Downloads$ cd orabuntu-lxc-6.12.7-beta/anylinux/
