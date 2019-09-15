@@ -149,6 +149,7 @@ ubuntu@ip-10-0-138-77:~$
 #### Unzip Orabuntu-LXC Git Archive
 ```
 ubuntu@ip-10-0-138-77:~$ unzip 6.12.7-beta.zip 
+
 Archive:  6.12.7-beta.zip
 5644534c6b1964870ffe01932d0d730b0b64523c
    creating: orabuntu-lxc-6.12.7-beta/
@@ -275,7 +276,9 @@ ubuntu@ip-10-0-138-77:~$
 #### Create Orabuntu-LXC User
 ```
 ubuntu@ip-10-0-138-77:~/orabuntu-lxc-6.12.7-beta/orabuntu$ mkdir -p ../installs/logs
+
 ubuntu@ip-10-0-138-77:~/orabuntu-lxc-6.12.7-beta/orabuntu$ ./orabuntu-services-0.sh
+
 ubuntu@ip-10-0-138-77:~/orabuntu-lxc-6.12.7-beta/orabuntu$ 
 ```
 #### Verify Orabuntu-LXC User
@@ -297,6 +300,7 @@ orabuntu@pasadena1:~/Downloads$
 #### Login Ubuntu EC2 Instance
 ```
 ubuntu@ubuntu-ThinkPad-P72:~/Keys$ ssh -i "gilkey1.pem" ubuntu@ec2-54-164-28-45.compute-1.amazonaws.com
+
 Welcome to Ubuntu 16.04.6 LTS (GNU/Linux 4.4.0-1087-aws x86_64)
 
  * Documentation:  https://help.ubuntu.com
@@ -317,9 +321,13 @@ ubuntu@ip-10-0-138-77:~$
 ```
 ubuntu@ip-10-0-138-77:~$ sudo su -
 root@ip-10-0-138-77:~# cd /home/ubuntu/orabuntu-lxc-6.12.7-beta/installs/logs/
+
 root@ip-10-0-138-77:/home/ubuntu/orabuntu-lxc-6.12.7-beta/installs/logs# cp orabuntu-password.txt /home/orabuntu/.
+
 root@ip-10-0-138-77:/home/ubuntu/orabuntu-lxc-6.12.7-beta/installs/logs# cd /home/orabuntu
+
 root@ip-10-0-138-77:/home/orabuntu# chown orabuntu:orabuntu orabuntu-password.txt 
+
 root@ip-10-0-138-77:/home/orabuntu# exit
 logout
 ubuntu@ip-10-0-138-77:~$ 
@@ -331,7 +339,9 @@ ubuntu@ip-10-0-138-77:~$ ls -lrt
 total 672
 -rw-rw-r-- 1 ubuntu ubuntu 680825 Sep 15 16:37 6.12.7-beta.zip
 drwxrwxr-x 8 ubuntu ubuntu   4096 Sep 15 16:40 orabuntu-lxc-6.12.7-beta
+
 ubuntu@ip-10-0-138-77:~$ rm -rf *
+
 ubuntu@ip-10-0-138-77:~$ ls -lrt
 total 0
 ubuntu@ip-10-0-138-77:~$
@@ -340,15 +350,18 @@ ubuntu@ip-10-0-138-77:~$
 ```
 ubuntu@ip-10-0-138-77:~$ su - orabuntu
 Password: (password is "orabuntu" by default)
+
 To run a command as administrator (user "root"), use "sudo <command>".
 See "man sudo_root" for details.
 
 orabuntu@ip-10-0-138-77:~$ cd Downloads
+
 orabuntu@ip-10-0-138-77:~/Downloads$
 ```
 #### Download Orabuntu-LXC Git Archive
 ```
 orabuntu@ip-10-0-138-77:~/Downloads$ wget https://github.com/gstanden/orabuntu-lxc/archive/6.12.7-beta.zip
+
 --2019-09-15 16:49:11--  https://github.com/gstanden/orabuntu-lxc/archive/6.12.7-beta.zip
 Resolving github.com (github.com)... 192.30.253.112
 Connecting to github.com (github.com)|192.30.253.112|:443... connected.
@@ -370,6 +383,7 @@ orabuntu@ip-10-0-138-77:~/Downloads$
 #### Unzip Orabuntu-LXC Git Archive
 ```
 orabuntu@ip-10-0-138-77:~/Downloads$ unzip 6.12.7-beta.zip 
+
 Archive:  6.12.7-beta.zip
 5644534c6b1964870ffe01932d0d730b0b64523c
    creating: orabuntu-lxc-6.12.7-beta/
@@ -496,6 +510,7 @@ orabuntu@ip-10-0-138-77:~/Downloads$
 #### Navigate to anylinux directory
 ```
 orabuntu@ip-10-0-138-77:~/Downloads$ cd orabuntu-lxc-6.12.7-beta/anylinux/
+
 orabuntu@ip-10-0-138-77:~/Downloads/orabuntu-lxc-6.12.7-beta/anylinux$
 ```
 #### Install Orabuntu-LXC HUB host
