@@ -12,7 +12,7 @@ Orabuntu-LXC currently has full support for some Amazon AMI types; "full support
 
 * Ubuntu Server 16.04 LTS (HVM), SSD Volume Type (free-tier t2.micro)
 
-This is supported as of [Orabuntu-LXC release 6.12.7-beta AMIDE](https://github.com/gstanden/orabuntu-lxc/releases).
+This is supported as of [Orabuntu-LXC release 6.12.8-beta AMIDE](https://github.com/gstanden/orabuntu-lxc/releases).
 
 #### AWS Knowledge Level Requirements
 
@@ -28,7 +28,7 @@ Currently the installation of Orabuntu-LXC on AWS is almost totally automated bu
 
 Orabuntu-LXC has a custom AMI on the roadmap for 2018 but it is not yet available so these manual steps still need to be done.
 
-Note that in what follows below, [an Orabuntu-LXC release](https://github.com/gstanden/orabuntu-lxc/archive/6.11.1-beta.zip) can be used instead of the master branch.  If using a release, substitute the name of the release for "orabuntu-lxc-master" in the instructions below.
+Note that in what follows below, [Orabuntu-LXC 6.12.8-beta AMIDE](https://github.com/gstanden/orabuntu-lxc/releases) or higher version must be used.  
 
 #### Connect to the EC2 host
 
