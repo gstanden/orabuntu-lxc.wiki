@@ -127,6 +127,7 @@ ubuntu@ip-10-0-131-213:~$
 #### Download Orabuntu-LXC Git Archive
 ```
 ubuntu@ip-10-0-138-77:~$ wget https://github.com/gstanden/orabuntu-lxc/archive/6.12.7-beta.zip
+
 --2019-09-15 16:37:57--  https://github.com/gstanden/orabuntu-lxc/archive/6.12.7-beta.zip
 Resolving github.com (github.com)... 192.30.253.112
 Connecting to github.com (github.com)|192.30.253.112|:443... connected.
