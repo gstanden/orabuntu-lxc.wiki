@@ -296,23 +296,34 @@ orabuntu@pasadena1:~/Downloads$
 ```
 #### Login Ubuntu EC2 Instance
 ```
-orabuntu@pasadena1:~/Downloads$ ssh -i "gilkey1.pem" ubuntu@ec2-54-92-249-189.compute-1.amazonaws.com
-
-Welcome to Ubuntu 16.04.4 LTS (GNU/Linux 4.4.0-1052-aws x86_64)
+ubuntu@ubuntu-ThinkPad-P72:~/Keys$ ssh -i "gilkey1.pem" ubuntu@ec2-54-164-28-45.compute-1.amazonaws.com
+Welcome to Ubuntu 16.04.6 LTS (GNU/Linux 4.4.0-1087-aws x86_64)
 
  * Documentation:  https://help.ubuntu.com
  * Management:     https://landscape.canonical.com
  * Support:        https://ubuntu.com/advantage
 
-  Get cloud support with Ubuntu Advantage Cloud Guest:
-    http://www.ubuntu.com/business/services/cloud
+7 packages can be updated.
+7 updates are security updates.
 
-6 packages can be updated.
-6 updates are security updates.
+New release '18.04.2 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
 
 
-Last login: Fri Apr 13 14:08:23 2018 from 24.178.248.3
-ubuntu@ip-10-0-131-213:~$ 
+Last login: Sun Sep 15 16:33:45 2019 from 172.58.136.36
+ubuntu@ip-10-0-138-77:~$
+```
+#### Copy the orabuntu-password.txt File 
+```
+ubuntu@ip-10-0-138-77:~$ sudo su -
+root@ip-10-0-138-77:~# cd /home/ubuntu/orabuntu-lxc-6.12.7-beta/installs/logs/
+root@ip-10-0-138-77:/home/ubuntu/orabuntu-lxc-6.12.7-beta/installs/logs# cp orabuntu-password.txt /home/orabuntu/.
+root@ip-10-0-138-77:/home/ubuntu/orabuntu-lxc-6.12.7-beta/installs/logs# cd /home/orabuntu
+root@ip-10-0-138-77:/home/orabuntu# chown orabuntu:orabuntu orabuntu-password.txt 
+root@ip-10-0-138-77:/home/orabuntu# exit
+logout
+ubuntu@ip-10-0-138-77:~$ 
+
 ```
 #### Delete Orabuntu-LXC Git Archive
 ```
