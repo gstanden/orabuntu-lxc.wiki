@@ -508,20 +508,20 @@ Enter same passphrase again:
 Your identification has been saved in /home/orabuntu/.ssh/id_rsa.
 Your public key has been saved in /home/orabuntu/.ssh/id_rsa.pub.
 The key fingerprint is:
-SHA256:VEeECBgDepvTN9xiSnxcDGDeBO0kgof5wrv0gLCH8aE orabuntu@ip-10-0-131-213
+SHA256:bCm3zq4IVTy3c/ygAfUY2JbZOcdO6bqXVHhQ7IP8bVI orabuntu@ip-10-0-143-135
 The key's randomart image is:
 +---[RSA 2048]----+
-| +..**+. ..++    |
-|+.ooo+oo....     |
-|oo...+. +        |
-|+oo= o.+         |
-|oB=.+ O S        |
-|E+oo = o         |
-|..+ .            |
-| . .             |
-|                 |
+|       oo+ o +.  |
+|     ...=++ * .  |
+|      =.o .B =   |
+|     . = +  * = E|
+|    . . S +. + + |
+|   .   + *.o. o o|
+|  .     o  o.. o |
+|   . . o  . o    |
+|    . .o+  .     |
 +----[SHA256]-----+
-orabuntu@ip-10-0-131-213:~$ 
+orabuntu@ip-10-0-143-135:~$
 
 ```
 #### Copy Public Key from GRE Host
