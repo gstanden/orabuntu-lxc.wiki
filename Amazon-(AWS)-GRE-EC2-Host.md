@@ -128,21 +128,24 @@ ubuntu@ip-10-0-131-213:~$
 ```
 ubuntu@ip-10-0-138-77:~$ wget https://github.com/gstanden/orabuntu-lxc/archive/6.12.8-beta.zip
 
---2019-09-15 16:37:57--  https://github.com/gstanden/orabuntu-lxc/archive/6.12.7-beta.zip
-Resolving github.com (github.com)... 192.30.253.112
-Connecting to github.com (github.com)|192.30.253.112|:443... connected.
+--2019-09-15 19:25:39--  https://github.com/gstanden/orabuntu-lxc/archive/6.12.8-beta.zip
+Resolving github.com (github.com)... 140.82.113.3
+Connecting to github.com (github.com)|140.82.113.3|:443... connected.
 HTTP request sent, awaiting response... 302 Found
-Location: https://codeload.github.com/gstanden/orabuntu-lxc/zip/6.12.7-beta [following]
---2019-09-15 16:37:57--  https://codeload.github.com/gstanden/orabuntu-lxc/zip/6.12.7-beta
-Resolving codeload.github.com (codeload.github.com)... 140.82.113.10
-Connecting to codeload.github.com (codeload.github.com)|140.82.113.10|:443... connected.
+Location: https://codeload.github.com/gstanden/orabuntu-lxc/zip/6.12.8-beta [following]
+--2019-09-15 19:25:39--  https://codeload.github.com/gstanden/orabuntu-lxc/zip/6.12.8-beta
+Resolving codeload.github.com (codeload.github.com)... 192.30.253.120
+Connecting to codeload.github.com (codeload.github.com)|192.30.253.120|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: unspecified [application/zip]
-Saving to: ‘6.12.7-beta.zip’
+Saving to: ‘6.12.8-beta.zip’
 
-6.12.7-beta.zip                                          [ <=>                                                                                                                  ] 664.87K  --.-KB/s    in 0.1s    
+6.12.8-beta.zip                                          [ <=>                                                                                                                  ] 664.87K  --.-KB/s    in 0.1s    
 
-2019-09-15 16:37:57 (4.38 MB/s) - ‘6.12.7-beta.zip’ saved [680825]
+2019-09-15 19:25:39 (5.02 MB/s) - ‘6.12.8-beta.zip’ saved [680828]
+
+ubuntu@ip-10-0-143-135:~$ 
+
 
 ubuntu@ip-10-0-138-77:~$
 ```
