@@ -691,8 +691,7 @@ ubuntu@slideshow1:~/Downloads$
 ```
 #### Login Ubuntu EC2 Instance
 ```
-ubuntu@ubuntu-ThinkPad-P72:~/Keys$ ssh -i "gilkey1.pem" ubuntu@ec2-54-164-28-45.compute-1.amazonaws.com
-
+ubuntu@slideshow1:~/Downloads$ ssh -i "gilkey1.pem" ubuntu@ec2-3-82-47-118.compute-1.amazonaws.com
 Welcome to Ubuntu 16.04.6 LTS (GNU/Linux 4.4.0-1087-aws x86_64)
 
  * Documentation:  https://help.ubuntu.com
@@ -706,194 +705,185 @@ New release '18.04.2 LTS' available.
 Run 'do-release-upgrade' to upgrade to it.
 
 
-Last login: Sun Sep 15 16:33:45 2019 from 172.58.136.36
-ubuntu@ip-10-0-138-77:~$
+Last login: Sun Sep 15 22:58:52 2019 from 12.247.12.130
+ubuntu@ip-10-0-128-124:~$
 ```
 #### Delete Orabuntu-LXC Git Archive
 ```
-ubuntu@ip-10-0-138-77:~$ ls -lrt
+ubuntu@ip-10-0-128-124:~$ ls -lrt
 total 672
--rw-rw-r-- 1 ubuntu ubuntu 680825 Sep 15 16:37 6.12.7-beta.zip
-drwxrwxr-x 8 ubuntu ubuntu   4096 Sep 15 16:40 orabuntu-lxc-6.12.7-beta
-
-ubuntu@ip-10-0-138-77:~$ rm -rf *
-
-ubuntu@ip-10-0-138-77:~$ ls -lrt
-total 0
-ubuntu@ip-10-0-138-77:~$
+-rw-rw-r-- 1 ubuntu ubuntu 680828 Sep 15 22:52 6.12.8-beta.zip
+drwxrwxr-x 8 ubuntu ubuntu   4096 Sep 15 22:52 orabuntu-lxc-6.12.8-beta
+ubuntu@ip-10-0-128-124:~$ rm -rf *
+ubuntu@ip-10-0-128-124:~$
 ```
 #### Connect to orabuntu user
 ```
-ubuntu@ip-10-0-138-77:~$ su - orabuntu
-Password: (password is "orabuntu" by default)
-
+ubuntu@ip-10-0-128-124:~$ su - orabuntu
+Password: 
 To run a command as administrator (user "root"), use "sudo <command>".
 See "man sudo_root" for details.
 
-orabuntu@ip-10-0-138-77:~$ cd Downloads
-
-orabuntu@ip-10-0-138-77:~/Downloads$
+orabuntu@ip-10-0-128-124:~$ cd Downloads/
+orabuntu@ip-10-0-128-124:~/Downloads$
 ```
 #### Download Orabuntu-LXC Git Archive
 ```
-orabuntu@ip-10-0-138-77:~/Downloads$ wget https://github.com/gstanden/orabuntu-lxc/archive/6.12.7-beta.zip
-
---2019-09-15 16:49:11--  https://github.com/gstanden/orabuntu-lxc/archive/6.12.7-beta.zip
-Resolving github.com (github.com)... 192.30.253.112
-Connecting to github.com (github.com)|192.30.253.112|:443... connected.
+orabuntu@ip-10-0-128-124:~/Downloads$ wget https://github.com/gstanden/orabuntu-lxc/archive/6.12.8-beta.zip
+--2019-09-15 23:02:58--  https://github.com/gstanden/orabuntu-lxc/archive/6.12.8-beta.zip
+Resolving github.com (github.com)... 140.82.114.3
+Connecting to github.com (github.com)|140.82.114.3|:443... connected.
 HTTP request sent, awaiting response... 302 Found
-Location: https://codeload.github.com/gstanden/orabuntu-lxc/zip/6.12.7-beta [following]
---2019-09-15 16:49:11--  https://codeload.github.com/gstanden/orabuntu-lxc/zip/6.12.7-beta
-Resolving codeload.github.com (codeload.github.com)... 140.82.113.10
-Connecting to codeload.github.com (codeload.github.com)|140.82.113.10|:443... connected.
+Location: https://codeload.github.com/gstanden/orabuntu-lxc/zip/6.12.8-beta [following]
+--2019-09-15 23:02:58--  https://codeload.github.com/gstanden/orabuntu-lxc/zip/6.12.8-beta
+Resolving codeload.github.com (codeload.github.com)... 192.30.253.121
+Connecting to codeload.github.com (codeload.github.com)|192.30.253.121|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: unspecified [application/zip]
-Saving to: ‘6.12.7-beta.zip’
+Saving to: ‘6.12.8-beta.zip’
 
-6.12.7-beta.zip                                          [ <=>                                                                                                                  ] 664.87K  --.-KB/s    in 0.1s    
+6.12.8-beta.zip                                        [ <=>                                                                                                             ] 664.87K  --.-KB/s    in 0.1s    
 
-2019-09-15 16:49:11 (6.05 MB/s) - ‘6.12.7-beta.zip’ saved [680825]
+2019-09-15 23:02:58 (5.58 MB/s) - ‘6.12.8-beta.zip’ saved [680828]
 
-orabuntu@ip-10-0-138-77:~/Downloads$
+orabuntu@ip-10-0-128-124:~/Downloads$
 ```
 #### Unzip Orabuntu-LXC Git Archive
 ```
-orabuntu@ip-10-0-138-77:~/Downloads$ unzip 6.12.7-beta.zip 
-
-Archive:  6.12.7-beta.zip
-5644534c6b1964870ffe01932d0d730b0b64523c
-   creating: orabuntu-lxc-6.12.7-beta/
-  inflating: orabuntu-lxc-6.12.7-beta/COPYING  
-  inflating: orabuntu-lxc-6.12.7-beta/GNU3  
-  inflating: orabuntu-lxc-6.12.7-beta/README.md  
-  inflating: orabuntu-lxc-6.12.7-beta/_config.yml  
-   creating: orabuntu-lxc-6.12.7-beta/anylinux/
-  inflating: orabuntu-lxc-6.12.7-beta/anylinux/COPYING  
-  inflating: orabuntu-lxc-6.12.7-beta/anylinux/GNU3  
-  inflating: orabuntu-lxc-6.12.7-beta/anylinux/anylinux-services-0.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/anylinux/anylinux-services-1.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/anylinux/anylinux-services.ADD.CLONES.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/anylinux/anylinux-services.ADD.RELEASE.ON.GRE.HOST.1420.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/anylinux/anylinux-services.ADD.RELEASE.ON.HUB.HOST.1500.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/anylinux/anylinux-services.GRE.HOST.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/anylinux/anylinux-services.HUB.HOST.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/anylinux/anylinux-services.VM.ON.GRE.HOST.1420.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/anylinux/anylinux-services.VM.ON.HUB.HOST.1500.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/anylinux/anylinux-services.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/anylinux/anylinux.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/anylinux/dnf2yum  
-  inflating: orabuntu-lxc-6.12.7-beta/anylinux/vercomp  
-  inflating: orabuntu-lxc-6.12.7-beta/description  
-   creating: orabuntu-lxc-6.12.7-beta/linuxsan/
-   creating: orabuntu-lxc-6.12.7-beta/linuxsan/scst/
-  inflating: orabuntu-lxc-6.12.7-beta/linuxsan/scst/scst-files.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/linuxsan/scst/scst-files.tar  
-   creating: orabuntu-lxc-6.12.7-beta/linuxsan/tgt/
-  inflating: orabuntu-lxc-6.12.7-beta/linuxsan/tgt/tgt-files.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/linuxsan/tgt/tgt-files.tar  
-   creating: orabuntu-lxc-6.12.7-beta/orabuntu/
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/COPYING  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/GNU3  
-   creating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/COPYING  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/GNU3  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/dns-dhcp-cont.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/dns-dhcp-cont.tar  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/dns-dhcp-host.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/dns-dhcp-host.tar  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/docker.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/docker_install_orabuntu.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/file-exceptions.txt  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/lxc-oracle-files.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/lxc-oracle-files.tar  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/nameserver_copy.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/scst-files.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/scst-files.tar  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/tgt-files.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/tgt-files.tar  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/ubuntu-host.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/archives/ubuntu-host.tar  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/orabuntu-services-0.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/orabuntu-services-1.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/orabuntu-services-2.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/orabuntu-services-3.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/orabuntu-services-4.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/orabuntu/orabuntu-services-5.sh  
-   creating: orabuntu-lxc-6.12.7-beta/products/
-   creating: orabuntu-lxc-6.12.7-beta/products/no-product/
-  inflating: orabuntu-lxc-6.12.7-beta/products/no-product/no-product  
-  inflating: orabuntu-lxc-6.12.7-beta/products/no-product/no-product.cnf  
-  inflating: orabuntu-lxc-6.12.7-beta/products/no-product/no-product.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/products/no-product/no-product.net  
-  inflating: orabuntu-lxc-6.12.7-beta/products/no-product/no-product.tar  
-   creating: orabuntu-lxc-6.12.7-beta/products/oracle-db/
-  inflating: orabuntu-lxc-6.12.7-beta/products/oracle-db/oracle-db  
-  inflating: orabuntu-lxc-6.12.7-beta/products/oracle-db/oracle-db.cnf  
-  inflating: orabuntu-lxc-6.12.7-beta/products/oracle-db/oracle-db.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/products/oracle-db/oracle-db.net  
-  inflating: orabuntu-lxc-6.12.7-beta/products/oracle-db/oracle-db.tar  
-   creating: orabuntu-lxc-6.12.7-beta/products/oracle-gi-18c/
-  inflating: orabuntu-lxc-6.12.7-beta/products/oracle-gi-18c/oracle-gi-18c  
-  inflating: orabuntu-lxc-6.12.7-beta/products/oracle-gi-18c/oracle-gi-18c.cnf  
-  inflating: orabuntu-lxc-6.12.7-beta/products/oracle-gi-18c/oracle-gi-18c.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/products/oracle-gi-18c/oracle-gi-18c.net  
-  inflating: orabuntu-lxc-6.12.7-beta/products/oracle-gi-18c/oracle-gi-18c.tar  
-   creating: orabuntu-lxc-6.12.7-beta/products/oracle-gi-19c/
-  inflating: orabuntu-lxc-6.12.7-beta/products/oracle-gi-19c/oracle-gi-19c  
-  inflating: orabuntu-lxc-6.12.7-beta/products/oracle-gi-19c/oracle-gi-19c.cnf  
-  inflating: orabuntu-lxc-6.12.7-beta/products/oracle-gi-19c/oracle-gi-19c.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/products/oracle-gi-19c/oracle-gi-19c.net  
-  inflating: orabuntu-lxc-6.12.7-beta/products/oracle-gi-19c/oracle-gi-19c.tar  
-   creating: orabuntu-lxc-6.12.7-beta/products/workspaces/
-  inflating: orabuntu-lxc-6.12.7-beta/products/workspaces/workspaces  
-  inflating: orabuntu-lxc-6.12.7-beta/products/workspaces/workspaces.cnf  
-  inflating: orabuntu-lxc-6.12.7-beta/products/workspaces/workspaces.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/products/workspaces/workspaces.net  
-  inflating: orabuntu-lxc-6.12.7-beta/products/workspaces/workspaces.tar  
-   creating: orabuntu-lxc-6.12.7-beta/uekulele/
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/COPYING  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/GNU3  
-   creating: orabuntu-lxc-6.12.7-beta/uekulele/archives/
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/COPYING  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/GNU3  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/dns-dhcp-cont.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/dns-dhcp-cont.tar  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/dns-dhcp-host.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/dns-dhcp-host.tar  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/docker_install_uekulele.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/file-exceptions.txt  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/lxc-oracle-files.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/lxc-oracle-files.tar  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/nameserver_copy.sh  
-   creating: orabuntu-lxc-6.12.7-beta/uekulele/archives/rootfs/
-   creating: orabuntu-lxc-6.12.7-beta/uekulele/archives/rootfs/etc/
-   creating: orabuntu-lxc-6.12.7-beta/uekulele/archives/rootfs/etc/dhcp/
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/rootfs/etc/dhcp/dhclient.conf  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/scst-files.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/scst-files.tar  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/tgt-files.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/tgt-files.tar  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/ubuntu-host.lst  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/archives/ubuntu-host.tar  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/uekulele-services-0.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/uekulele-services-1.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/uekulele-services-2.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/uekulele-services-3.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/uekulele-services-4.sh  
-  inflating: orabuntu-lxc-6.12.7-beta/uekulele/uekulele-services-5.sh  
-orabuntu@ip-10-0-138-77:~/Downloads$ 
+orabuntu@ip-10-0-128-124:~/Downloads$ unzip 6.12.8-beta.zip 
+Archive:  6.12.8-beta.zip
+d4d667ad34413a1aa1f2f5f4a7ece2ec4da51abe
+   creating: orabuntu-lxc-6.12.8-beta/
+  inflating: orabuntu-lxc-6.12.8-beta/COPYING  
+  inflating: orabuntu-lxc-6.12.8-beta/GNU3  
+  inflating: orabuntu-lxc-6.12.8-beta/README.md  
+  inflating: orabuntu-lxc-6.12.8-beta/_config.yml  
+   creating: orabuntu-lxc-6.12.8-beta/anylinux/
+  inflating: orabuntu-lxc-6.12.8-beta/anylinux/COPYING  
+  inflating: orabuntu-lxc-6.12.8-beta/anylinux/GNU3  
+  inflating: orabuntu-lxc-6.12.8-beta/anylinux/anylinux-services-0.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/anylinux/anylinux-services-1.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/anylinux/anylinux-services.ADD.CLONES.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/anylinux/anylinux-services.ADD.RELEASE.ON.GRE.HOST.1420.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/anylinux/anylinux-services.ADD.RELEASE.ON.HUB.HOST.1500.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/anylinux/anylinux-services.GRE.HOST.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/anylinux/anylinux-services.HUB.HOST.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/anylinux/anylinux-services.VM.ON.GRE.HOST.1420.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/anylinux/anylinux-services.VM.ON.HUB.HOST.1500.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/anylinux/anylinux-services.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/anylinux/anylinux.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/anylinux/dnf2yum  
+  inflating: orabuntu-lxc-6.12.8-beta/anylinux/vercomp  
+  inflating: orabuntu-lxc-6.12.8-beta/description  
+   creating: orabuntu-lxc-6.12.8-beta/linuxsan/
+   creating: orabuntu-lxc-6.12.8-beta/linuxsan/scst/
+  inflating: orabuntu-lxc-6.12.8-beta/linuxsan/scst/scst-files.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/linuxsan/scst/scst-files.tar  
+   creating: orabuntu-lxc-6.12.8-beta/linuxsan/tgt/
+  inflating: orabuntu-lxc-6.12.8-beta/linuxsan/tgt/tgt-files.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/linuxsan/tgt/tgt-files.tar  
+   creating: orabuntu-lxc-6.12.8-beta/orabuntu/
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/COPYING  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/GNU3  
+   creating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/COPYING  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/GNU3  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/dns-dhcp-cont.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/dns-dhcp-cont.tar  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/dns-dhcp-host.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/dns-dhcp-host.tar  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/docker.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/docker_install_orabuntu.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/file-exceptions.txt  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/lxc-oracle-files.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/lxc-oracle-files.tar  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/nameserver_copy.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/scst-files.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/scst-files.tar  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/tgt-files.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/tgt-files.tar  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/ubuntu-host.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/archives/ubuntu-host.tar  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/orabuntu-services-0.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/orabuntu-services-1.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/orabuntu-services-2.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/orabuntu-services-3.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/orabuntu-services-4.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/orabuntu/orabuntu-services-5.sh  
+   creating: orabuntu-lxc-6.12.8-beta/products/
+   creating: orabuntu-lxc-6.12.8-beta/products/no-product/
+  inflating: orabuntu-lxc-6.12.8-beta/products/no-product/no-product  
+  inflating: orabuntu-lxc-6.12.8-beta/products/no-product/no-product.cnf  
+  inflating: orabuntu-lxc-6.12.8-beta/products/no-product/no-product.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/products/no-product/no-product.net  
+  inflating: orabuntu-lxc-6.12.8-beta/products/no-product/no-product.tar  
+   creating: orabuntu-lxc-6.12.8-beta/products/oracle-db/
+  inflating: orabuntu-lxc-6.12.8-beta/products/oracle-db/oracle-db  
+  inflating: orabuntu-lxc-6.12.8-beta/products/oracle-db/oracle-db.cnf  
+  inflating: orabuntu-lxc-6.12.8-beta/products/oracle-db/oracle-db.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/products/oracle-db/oracle-db.net  
+  inflating: orabuntu-lxc-6.12.8-beta/products/oracle-db/oracle-db.tar  
+   creating: orabuntu-lxc-6.12.8-beta/products/oracle-gi-18c/
+  inflating: orabuntu-lxc-6.12.8-beta/products/oracle-gi-18c/oracle-gi-18c  
+  inflating: orabuntu-lxc-6.12.8-beta/products/oracle-gi-18c/oracle-gi-18c.cnf  
+  inflating: orabuntu-lxc-6.12.8-beta/products/oracle-gi-18c/oracle-gi-18c.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/products/oracle-gi-18c/oracle-gi-18c.net  
+  inflating: orabuntu-lxc-6.12.8-beta/products/oracle-gi-18c/oracle-gi-18c.tar  
+   creating: orabuntu-lxc-6.12.8-beta/products/oracle-gi-19c/
+  inflating: orabuntu-lxc-6.12.8-beta/products/oracle-gi-19c/oracle-gi-19c  
+  inflating: orabuntu-lxc-6.12.8-beta/products/oracle-gi-19c/oracle-gi-19c.cnf  
+  inflating: orabuntu-lxc-6.12.8-beta/products/oracle-gi-19c/oracle-gi-19c.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/products/oracle-gi-19c/oracle-gi-19c.net  
+  inflating: orabuntu-lxc-6.12.8-beta/products/oracle-gi-19c/oracle-gi-19c.tar  
+   creating: orabuntu-lxc-6.12.8-beta/products/workspaces/
+  inflating: orabuntu-lxc-6.12.8-beta/products/workspaces/workspaces  
+  inflating: orabuntu-lxc-6.12.8-beta/products/workspaces/workspaces.cnf  
+  inflating: orabuntu-lxc-6.12.8-beta/products/workspaces/workspaces.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/products/workspaces/workspaces.net  
+  inflating: orabuntu-lxc-6.12.8-beta/products/workspaces/workspaces.tar  
+   creating: orabuntu-lxc-6.12.8-beta/uekulele/
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/COPYING  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/GNU3  
+   creating: orabuntu-lxc-6.12.8-beta/uekulele/archives/
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/COPYING  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/GNU3  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/dns-dhcp-cont.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/dns-dhcp-cont.tar  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/dns-dhcp-host.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/dns-dhcp-host.tar  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/docker_install_uekulele.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/file-exceptions.txt  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/lxc-oracle-files.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/lxc-oracle-files.tar  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/nameserver_copy.sh  
+   creating: orabuntu-lxc-6.12.8-beta/uekulele/archives/rootfs/
+   creating: orabuntu-lxc-6.12.8-beta/uekulele/archives/rootfs/etc/
+   creating: orabuntu-lxc-6.12.8-beta/uekulele/archives/rootfs/etc/dhcp/
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/rootfs/etc/dhcp/dhclient.conf  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/scst-files.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/scst-files.tar  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/tgt-files.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/tgt-files.tar  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/ubuntu-host.lst  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/archives/ubuntu-host.tar  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/uekulele-services-0.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/uekulele-services-1.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/uekulele-services-2.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/uekulele-services-3.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/uekulele-services-4.sh  
+  inflating: orabuntu-lxc-6.12.8-beta/uekulele/uekulele-services-5.sh  
+orabuntu@ip-10-0-128-124:~/Downloads$ 
 ```
 #### Navigate to anylinux directory
 ```
-orabuntu@ip-10-0-138-77:~/Downloads$ cd orabuntu-lxc-6.12.7-beta/anylinux/
-
-orabuntu@ip-10-0-138-77:~/Downloads/orabuntu-lxc-6.12.7-beta/anylinux$
+orabuntu@ip-10-0-128-124:~/Downloads$ cd orabuntu-lxc-6.12.8-beta/anylinux/
+orabuntu@ip-10-0-128-124:~/Downloads/orabuntu-lxc-6.12.8-beta/anylinux$
 ```
 #### Install Orabuntu-LXC HUB host
 
 The Orabuntu-LXC HUB host is the first install in any Orabuntu-LXC deployment. 
 ```
-orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ ./anylinux-services.HUB.HOST.sh new
+orabuntu@ip-10-0-128-124:~/Downloads/orabuntu-lxc-6.12.8-beta/anylinux$ ./anylinux-services.HUB.HOST.sh new
 
 type in the orabuntu sudo password if prompted (by default password is "orabuntu").
 ```
