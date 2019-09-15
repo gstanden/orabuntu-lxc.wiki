@@ -315,22 +315,6 @@ Run 'do-release-upgrade' to upgrade to it.
 Last login: Sun Sep 15 16:33:45 2019 from 172.58.136.36
 ubuntu@ip-10-0-138-77:~$
 ```
-#### Copy the orabuntu-password.txt File 
-```
-ubuntu@ip-10-0-138-77:~$ sudo su -
-root@ip-10-0-138-77:~# cd /home/ubuntu/orabuntu-lxc-6.12.7-beta/installs/logs/
-
-root@ip-10-0-138-77:/home/ubuntu/orabuntu-lxc-6.12.7-beta/installs/logs# cp orabuntu-password.txt /home/orabuntu/.
-
-root@ip-10-0-138-77:/home/ubuntu/orabuntu-lxc-6.12.7-beta/installs/logs# cd /home/orabuntu
-
-root@ip-10-0-138-77:/home/orabuntu# chown orabuntu:orabuntu orabuntu-password.txt 
-
-root@ip-10-0-138-77:/home/orabuntu# exit
-logout
-ubuntu@ip-10-0-138-77:~$ 
-
-```
 #### Delete Orabuntu-LXC Git Archive
 ```
 ubuntu@ip-10-0-138-77:~$ ls -lrt
@@ -504,14 +488,6 @@ Archive:  6.12.7-beta.zip
   inflating: orabuntu-lxc-6.12.7-beta/uekulele/uekulele-services-4.sh  
   inflating: orabuntu-lxc-6.12.7-beta/uekulele/uekulele-services-5.sh  
 orabuntu@ip-10-0-138-77:~/Downloads$ 
-```
-#### Move orabuntu-password.txt file
-```
-orabuntu@ip-10-0-138-77:~/Downloads/orabuntu-lxc-6.12.7-beta$ sudo chown -R orabuntu:orabuntu installs/logs
-[sudo] password for orabuntu: 
-orabuntu@ip-10-0-138-77:~/Downloads/orabuntu-lxc-6.12.7-beta$ cd
-orabuntu@ip-10-0-138-77:~$ mv orabuntu-password.txt ./Downloads/orabuntu-lxc-6.12.7-beta/installs/logs/.
-orabuntu@ip-10-0-138-77:~$
 ```
 #### Navigate to anylinux directory
 ```
