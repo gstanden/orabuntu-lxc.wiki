@@ -67,7 +67,7 @@ ubuntu@ip-10-0-131-213:~$
 ```
 #### Update Ubuntu EC2 instance
 ```
-ubuntu@ip-10-0-131-213:~$ sudo apt-get update
+ubuntu@ip-10-0-131-213:~$ sudo apt-get -y update
 
 Hit:1 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial InRelease
 Get:2 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates InRelease [102 kB]
