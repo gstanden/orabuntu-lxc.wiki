@@ -95,10 +95,9 @@ The following packages will be upgraded:
   libcurl3-gnutls libgcrypt20 libicu55 libpam-systemd libpci3 libplymouth4 libssl1.0.0 libsystemd0 libudev1 lshw openssl patch pciutils plymouth plymouth-theme-ubuntu-text python3-apport python3-distupgrade python3-problem-report
   systemd systemd-sysv ubuntu-release-upgrader-core udev update-notifier-common xdg-user-dirs
 42 upgraded, 0 newly installed, 0 to remove and 3 not upgraded.
-Need to get 21.3 MB of archives.
-After this operation, 33.8 kB disk space will be freed.
-Do you want to continue? [Y/n] Y
-Get:1 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 dpkg amd64 1.18.4ubuntu1.4 [2,088 kB]
+.
+.
+.
 (output redacted for brevity)
 .
 .
