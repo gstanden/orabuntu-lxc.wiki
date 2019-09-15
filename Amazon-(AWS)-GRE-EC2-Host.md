@@ -379,15 +379,15 @@ ubuntu@ip-10-0-139-51:~$
 ```
 #### Create Orabuntu-LXC User
 ```
-ubuntu@ip-10-0-128-124:~$ cd orabuntu-lxc-6.12.8-beta/orabuntu/
-ubuntu@ip-10-0-128-124:~/orabuntu-lxc-6.12.8-beta/orabuntu$ ./orabuntu-services-0.sh
-ubuntu@ip-10-0-128-124:~/orabuntu-lxc-6.12.8-beta/orabuntu$
+ubuntu@ip-10-0-139-51:~$ cd orabuntu-lxc-6.12.8-beta/orabuntu/
+ubuntu@ip-10-0-139-51:~/orabuntu-lxc-6.12.8-beta/orabuntu$ ./orabuntu-services-0.sh
+ubuntu@ip-10-0-139-51:~/orabuntu-lxc-6.12.8-beta/orabuntu$
 ```
 #### Verify Orabuntu-LXC User
 ```
-ubuntu@ip-10-0-128-124:~/orabuntu-lxc-6.12.8-beta/orabuntu$ id orabuntu
-uid=1001(orabuntu) gid=1001(orabuntu) groups=1001(orabuntu),27(sudo)
-ubuntu@ip-10-0-128-124:~/orabuntu-lxc-6.12.8-beta/orabuntu$
+ubuntu@ip-10-0-139-51:~$ cd orabuntu-lxc-6.12.8-beta/orabuntu/
+ubuntu@ip-10-0-139-51:~/orabuntu-lxc-6.12.8-beta/orabuntu$ ./orabuntu-services-0.sh
+ubuntu@ip-10-0-139-51:~/orabuntu-lxc-6.12.8-beta/orabuntu$
 ```
 #### Reboot Ubuntu EC2 Instance
 ```
