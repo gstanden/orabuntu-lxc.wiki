@@ -82,7 +82,7 @@ ubuntu@ip-10-0-131-213:~$
 ```
 #### Upgrade Ubuntu EC2 instance
 ```
-ubuntu@ip-10-0-131-213:~$ sudo apt-get upgrade
+ubuntu@ip-10-0-131-213:~$ sudo apt-get -y upgrade
 
 Reading package lists... Done
 Building dependency tree       
