@@ -518,6 +518,8 @@ orabuntu@ip-10-0-138-77:~/Downloads/orabuntu-lxc-6.12.7-beta/anylinux$
 The Orabuntu-LXC HUB host is the first install in any Orabuntu-LXC deployment. 
 ```
 orabuntu@ip-10-0-131-213:~/orabuntu-lxc-master/anylinux$ ./anylinux-services.HUB.HOST.sh new
+
+type in the orabuntu sudo password if prompted (by default password is "orabuntu").
 ```
 The Orabuntu-LXC installer runs a fully automated install.
 
