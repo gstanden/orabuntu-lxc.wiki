@@ -65,42 +65,6 @@ See "man sudo_root" for details.
 
 ubuntu@ip-10-0-131-213:~$ 
 ```
-#### Edit /etc/hosts
-
-The /etc/hosts file on Ubuntu needs an additional entry for the host itself or else it causes the warnings as shown below when using the "sudo" command.
-
-```
-ubuntu@ip-10-0-131-213:~$ sudo su -
-sudo: unable to resolve host ip-10-0-131-213: Connection timed out
-root@ip-10-0-131-213:~# 
-```
-
-Edit the /etc/hosts to include the hostname and ip address of the host as shown below.  Here is the how the default /etc/hosts should look after the edit.
-
-```
-ubuntu@ip-10-0-131-213:~$ sudo vi /etc/hosts
-
-sudo: unable to resolve host ip-10-0-131-213: Connection timed out
-ubuntu@ip-10-0-131-213:~$ cat /etc/hosts
-127.0.0.1 localhost
-10.0.131.213	ip-10-0-131-213     <-- This line has been added
-# The following lines are desirable for IPv6 capable hosts
-::1 ip6-localhost ip6-loopback
-fe00::0 ip6-localnet
-ff00::0 ip6-mcastprefix
-ff02::1 ip6-allnodes
-ff02::2 ip6-allrouters
-ff02::3 ip6-allhosts
-ubuntu@ip-10-0-131-213:~$ 
-```
-#### Retest the "sudo" command to verify warning gone
-```
-ubuntu@ip-10-0-131-213:~$ sudo su -
-
-root@ip-10-0-131-213:~# exit
-logout
-ubuntu@ip-10-0-131-213:~$ 
-```
 #### Update Ubuntu EC2 instance
 ```
 ubuntu@ip-10-0-131-213:~$ sudo apt-get update
