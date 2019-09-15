@@ -33,41 +33,6 @@ Note that in what follows below, [Orabuntu-LXC 6.12.8-beta AMIDE](https://github
 #### Connect to the EC2 host
 
 ```
-### Orabuntu-LXC on AWS
-
-Orabuntu-LXC currently has full support for some Amazon AMI types; "full support" means:
-
-* Orabuntu-LXC OpenvSwitch networks can be spanned across multiple EC2 LXC hosts
-* Docker and LXC containers and all hosts and VMs are fully networked to each other.
-* The LXC containerized DNS/DHCP is replicated every x minutes across all EC2 host instances
-* The LXC containerized DNS/DHCP replication interval is user-settable
-* The LXC containerized DNS/DHCP on any host provides DNS/DHCP for all hosts
-
-#### Orabuntu-LXC fully-supported AMI types are listed below.
-
-* Ubuntu Server 16.04 LTS (HVM), SSD Volume Type (free-tier t2.micro)
-
-This is supported as of [Orabuntu-LXC release 6.12.8-beta AMIDE](https://github.com/gstanden/orabuntu-lxc/releases).
-
-#### AWS Knowledge Level Requirements
-
-This installation requires only a very basic knowledge of how to launch an AWS EC2 instance from the console or CLI, and then how to connect to the AWS instance over ssh using a private key file.  No other advanced knowledge of AWS is required.
-
-#### AWS System Requirements
-
-The AWS EC2 instances that will belong to the Orabuntu-LXC federation of EC2 instances must be able to ping each other and must be able to pass traffic over port 22 SSH among themselves.  One way to achieve this is to create a VPC and install all EC2 instances in this VPC.
-
-### Installing Orabuntu-LXC on AWS
-
-Currently the installation of Orabuntu-LXC on AWS is almost totally automated but there are a few steps required to prepare the Ubuntu 16.04 AMI for Orabuntu-LXC installation.  These preparation steps apply whether the AMI will be an Orabuntu-LXC "HUB" host or a "SPOKE" host.
-
-Orabuntu-LXC has a custom AMI on the roadmap for 2018 but it is not yet available so these manual steps still need to be done.
-
-Note that in what follows below, [Orabuntu-LXC 6.12.8-beta AMIDE](https://github.com/gstanden/orabuntu-lxc/releases) or higher version must be used for multi-host federations of a HUB EC2 host with one or more GRE SPOKE EC2 hosts.
-
-#### Connect to the EC2 host
-
-```
 ubuntu@slideshow1:~/Downloads$ ssh -i "gilkey1.pem" ubuntu@ec2-3-82-47-118.compute-1.amazonaws.com
 The authenticity of host 'ec2-3-82-47-118.compute-1.amazonaws.com (3.82.47.118)' can't be established.
 ECDSA key fingerprint is SHA256:QJs9MEl3Fbx3DZtnI9+Q8Syvd5a1OUzM6raNDfUe2I0.
