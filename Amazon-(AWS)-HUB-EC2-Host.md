@@ -275,8 +275,6 @@ ubuntu@ip-10-0-138-77:~$
 ```
 #### Create Orabuntu-LXC User
 ```
-ubuntu@ip-10-0-138-77:~/orabuntu-lxc-6.12.7-beta/orabuntu$ mkdir -p ../installs/logs
-
 ubuntu@ip-10-0-138-77:~/orabuntu-lxc-6.12.7-beta/orabuntu$ ./orabuntu-services-0.sh
 
 ubuntu@ip-10-0-138-77:~/orabuntu-lxc-6.12.7-beta/orabuntu$ 
