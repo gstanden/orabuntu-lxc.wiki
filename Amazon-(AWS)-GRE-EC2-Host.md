@@ -1382,28 +1382,6 @@ d4d667ad34413a1aa1f2f5f4a7ece2ec4da51abe
   inflating: orabuntu-lxc-6.12.8-beta/uekulele/uekulele-services-5.sh  
 orabuntu@ip-10-0-128-124:~/Downloads$ 
 ```
-#### Navigate to anylinux directory
-```
-orabuntu@ip-10-0-128-124:~/Downloads$ cd orabuntu-lxc-6.12.8-beta/anylinux/
-orabuntu@ip-10-0-128-124:~/Downloads/orabuntu-lxc-6.12.8-beta/anylinux$
-```
-#### Install Orabuntu-LXC HUB host
-
-The Orabuntu-LXC HUB host is the first install in any Orabuntu-LXC deployment. 
-```
-orabuntu@ip-10-0-128-124:~/Downloads/orabuntu-lxc-6.12.8-beta/anylinux$ ./anylinux-services.HUB.HOST.sh new
-
-type in the orabuntu sudo password if prompted (by default password is "orabuntu").
-
-==============================================
-Script: anylinux-services.HUB.HOST.sh         
-==============================================
-
-[sudo] password for orabuntu:
-```
-The Orabuntu-LXC installer runs a fully automated install.
-
-```
 #### Create Orabuntu User RSA key
 ```
 Be sure to connect as the "orabuntu" linux user before doing this step.
