@@ -356,7 +356,7 @@ ubuntu@ip-10-0-139-51:~/orabuntu-lxc-6.12.8-beta/orabuntu$
 ```
 #### Reboot Ubuntu EC2 Instance
 ```
-ubuntu@ip-10-0-128-124:~$ sudo reboot
+ubuntu@ip-10-0-139-51:~$ sudo reboot
 Connection to ec2-3-82-47-118.compute-1.amazonaws.com closed by remote host.
 Connection to ec2-3-82-47-118.compute-1.amazonaws.com closed.
 ubuntu@slideshow1:~/Downloads$ 
@@ -424,7 +424,7 @@ orabuntu@ip-10-0-139-51:~/Downloads$
 ```
 #### Unzip Orabuntu-LXC Git Archive
 ```
-orabuntu@ip-10-0-128-124:~/Downloads$ unzip 6.12.8-beta.zip 
+orabuntu@ip-10-0-139-51:~/Downloads$ unzip 6.12.8-beta.zip 
 Archive:  6.12.8-beta.zip
 d4d667ad34413a1aa1f2f5f4a7ece2ec4da51abe
    creating: orabuntu-lxc-6.12.8-beta/
@@ -546,7 +546,7 @@ d4d667ad34413a1aa1f2f5f4a7ece2ec4da51abe
   inflating: orabuntu-lxc-6.12.8-beta/uekulele/uekulele-services-3.sh  
   inflating: orabuntu-lxc-6.12.8-beta/uekulele/uekulele-services-4.sh  
   inflating: orabuntu-lxc-6.12.8-beta/uekulele/uekulele-services-5.sh  
-orabuntu@ip-10-0-128-124:~/Downloads$ 
+orabuntu@ip-10-0-139-51:~/Downloads$ 
 ```
 #### Navigate to anylinux directory
 ```
