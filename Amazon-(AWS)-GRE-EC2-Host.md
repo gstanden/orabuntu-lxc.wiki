@@ -878,9 +878,9 @@ orabuntu@ip-10-0-128-124:~/Downloads$
 ```
 Be sure to connect as the "orabuntu" linux user before doing this step.
 
-orabuntu@ip-10-0-131-213:~$ pwd
+orabuntu@ip-10-0-128-124:~$ pwd
 /home/orabuntu
-orabuntu@ip-10-0-131-213:~$ ssh-keygen -t rsa
+orabuntu@ip-10-0-128-124:~$ ssh-keygen -t rsa
 Generating public/private rsa key pair.
 Enter file in which to save the key (/home/orabuntu/.ssh/id_rsa): 
 Created directory '/home/orabuntu/.ssh'.
@@ -889,7 +889,7 @@ Enter same passphrase again:
 Your identification has been saved in /home/orabuntu/.ssh/id_rsa.
 Your public key has been saved in /home/orabuntu/.ssh/id_rsa.pub.
 The key fingerprint is:
-SHA256:bCm3zq4IVTy3c/ygAfUY2JbZOcdO6bqXVHhQ7IP8bVI orabuntu@ip-10-0-143-135
+SHA256:bCm3zq4IVTy3c/ygAfUY2JbZOcdO6bqXVHhQ7IP8bVI orabuntu@ip-10-0-128-124
 The key's randomart image is:
 +---[RSA 2048]----+
 |       oo+ o +.  |
@@ -902,23 +902,23 @@ The key's randomart image is:
 |   . . o  . o    |
 |    . .o+  .     |
 +----[SHA256]-----+
-orabuntu@ip-10-0-143-135:~$
+orabuntu@ip-10-0-128-124:~$
 
 ```
 #### Copy Public Key from GRE Host
 
 ##### Be sure to connect as the "orabuntu" user before doing this step.
 ```
-orabuntu@ip-10-0-131-213:~$ cd .ssh
-orabuntu@ip-10-0-131-213:~/.ssh$ cat id_rsa.pub 
-ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDcFcs3WFODU2vkkUAOFJ/xO/C5saZk8U3d35YVFEkJ9u+na8YIyfDidO8Hlrw3nLv7zixNowmwFgsRtHCQ4Bv5mYU2enzICt7YYBJQfeDT+1rYG4MkZs/4z5pMXj2G8aUMpY3vpwD+KeP4ig+hWsIW44LainZE/RA2UyxVkFey8JBg1DRULHSX2XbDrvXfGvd1jIoU8GzGEQJW+9A5gYTHNqJ2aYvkMfemm9hrt1KhC4HhfwjxV0i3oyO9IdWzn7DgrCWUJQFYEILDz+SsQqoEd0WUFT7SOR8PvcG88A/zkqwwKdPLlkpESILTKX2Uu8oLzk0zYPgYwJYipLyM7ge5 orabuntu@ip-10-0-131-213
-orabuntu@ip-10-0-131-213:~/.ssh$ 
+orabuntu@ip-10-0-128-124:~$ cd .ssh
+orabuntu@ip-10-0-128-124:~/.ssh$ cat id_rsa.pub 
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDcFcs3WFODU2vkkUAOFJ/xO/C5saZk8U3d35YVFEkJ9u+na8YIyfDidO8Hlrw3nLv7zixNowmwFgsRtHCQ4Bv5mYU2enzICt7YYBJQfeDT+1rYG4MkZs/4z5pMXj2G8aUMpY3vpwD+KeP4ig+hWsIW44LainZE/RA2UyxVkFey8JBg1DRULHSX2XbDrvXfGvd1jIoU8GzGEQJW+9A5gYTHNqJ2aYvkMfemm9hrt1KhC4HhfwjxV0i3oyO9IdWzn7DgrCWUJQFYEILDz+SsQqoEd0WUFT7SOR8PvcG88A/zkqwwKdPLlkpESILTKX2Uu8oLzk0zYPgYwJYipLyM7ge5 orabuntu@ip-10-0-128-124
+orabuntu@ip-10-0-128-124:~/.ssh$ 
 ```
 #### Create Authorized Keys File on HUB host
 
 ##### Be sure to connect as the "orabuntu" user before doing this step.
 
-Ensure that the /home/orabuntu/.ssh/authorized_keys file on the Orabuntu-LXC HUB host contains the public key of the new Orabuntu-LXC GRE host as shown below.  The authorized_keys file on the HUB host can simply be copied to the authorized_keys file on the GRE host.  Be sure to preserve any existing keys in the authorized_keys file, if any, that were created prior to deploying Orabuntu-LXC if these are not brand new EC2 instances.  In this example, ip-10-0-130-73 is the Orabuntu-LXC HUB host, and ip-10-0-139-79 is another Orabuntu-LXC GRE host that has already been installed, and ip-10-0-131-213 is the Orabuntu-LXC GRE host that we are configuring now.
+Ensure that the /home/orabuntu/.ssh/authorized_keys file on the Orabuntu-LXC HUB host contains the public key of the new Orabuntu-LXC GRE host as shown below.  The authorized_keys file on the HUB host can simply be copied to the authorized_keys file on the GRE host.  Be sure to preserve any existing keys in the authorized_keys file, if any, that were created prior to deploying Orabuntu-LXC if these are not brand new EC2 instances.  In this example, ip-10-0-130-73 is the Orabuntu-LXC HUB host, and ip-10-0-131-213 is another Orabuntu-LXC GRE host that has already been installed, and ip-10-0-131-213 is the Orabuntu-LXC GRE host that we are configuring now.
 
 The /home/orabuntu/.ssh/authorized_keys file should look like this on the Orabuntu-LXC HUB host in this example.  
 ```
