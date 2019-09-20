@@ -695,7 +695,7 @@ ubuntu@ubuntu-ThinkPad-P72:~/Keys$
 ```
 #### Login Ubuntu EC2 Instance
 ```
-ubuntu@slideshow1:~/Downloads$ ssh -i "gilkey1.pem" ubuntu@ec2-3-82-47-118.compute-1.amazonaws.com
+ubuntu@ubuntu-ThinkPad-P72:~/Keys$ ssh -i "gilkey1.pem" ubuntu@ec2-54-88-176-2.compute-1.amazonaws.com
 Welcome to Ubuntu 16.04.6 LTS (GNU/Linux 4.4.0-1087-aws x86_64)
 
  * Documentation:  https://help.ubuntu.com
@@ -709,52 +709,55 @@ New release '18.04.2 LTS' available.
 Run 'do-release-upgrade' to upgrade to it.
 
 
-Last login: Sun Sep 15 22:58:52 2019 from 12.247.12.130
-ubuntu@ip-10-0-128-124:~$
+Last login: Fri Sep 20 13:01:47 2019 from 172.58.139.100
+ubuntu@ip-10-0-134-46:~$
 ```
 #### Delete Orabuntu-LXC Git Archive
 ```
-ubuntu@ip-10-0-128-124:~$ ls -lrt
+Last login: Fri Sep 20 13:01:47 2019 from 172.58.139.100
+ubuntu@ip-10-0-134-46:~$ ls -lrt
 total 672
--rw-rw-r-- 1 ubuntu ubuntu 680828 Sep 15 22:52 6.12.8-beta.zip
-drwxrwxr-x 8 ubuntu ubuntu   4096 Sep 15 22:52 orabuntu-lxc-6.12.8-beta
-ubuntu@ip-10-0-128-124:~$ rm -rf *
-ubuntu@ip-10-0-128-124:~$
+-rw-rw-r-- 1 ubuntu ubuntu 680828 Sep 20 13:07 6.12.8-beta.zip
+drwxrwxr-x 8 ubuntu ubuntu   4096 Sep 20 13:09 orabuntu-lxc-6.12.8-beta
+ubuntu@ip-10-0-134-46:~$ rm -rf *
+ubuntu@ip-10-0-134-46:~$ ls -lrt
+total 0
+ubuntu@ip-10-0-134-46:~$
 ```
 #### Connect to orabuntu user
 ```
-ubuntu@ip-10-0-128-124:~$ su - orabuntu
+ubuntu@ip-10-0-134-46:~$ su - orabuntu
 Password: 
 To run a command as administrator (user "root"), use "sudo <command>".
 See "man sudo_root" for details.
 
-orabuntu@ip-10-0-128-124:~$ cd Downloads/
-orabuntu@ip-10-0-128-124:~/Downloads$
+orabuntu@ip-10-0-134-46:~$ cd Downloads/
+orabuntu@ip-10-0-134-46:~/Downloads$
 ```
 #### Download Orabuntu-LXC Git Archive
 ```
-orabuntu@ip-10-0-128-124:~/Downloads$ wget https://github.com/gstanden/orabuntu-lxc/archive/6.12.8-beta.zip
---2019-09-15 23:02:58--  https://github.com/gstanden/orabuntu-lxc/archive/6.12.8-beta.zip
-Resolving github.com (github.com)... 140.82.114.3
-Connecting to github.com (github.com)|140.82.114.3|:443... connected.
+orabuntu@ip-10-0-134-46:~/Downloads$ wget https://github.com/gstanden/orabuntu-lxc/archive/6.12.8-beta.zip
+--2019-09-20 13:15:09--  https://github.com/gstanden/orabuntu-lxc/archive/6.12.8-beta.zip
+Resolving github.com (github.com)... 192.30.253.112
+Connecting to github.com (github.com)|192.30.253.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://codeload.github.com/gstanden/orabuntu-lxc/zip/6.12.8-beta [following]
---2019-09-15 23:02:58--  https://codeload.github.com/gstanden/orabuntu-lxc/zip/6.12.8-beta
-Resolving codeload.github.com (codeload.github.com)... 192.30.253.121
-Connecting to codeload.github.com (codeload.github.com)|192.30.253.121|:443... connected.
+--2019-09-20 13:15:09--  https://codeload.github.com/gstanden/orabuntu-lxc/zip/6.12.8-beta
+Resolving codeload.github.com (codeload.github.com)... 140.82.113.9
+Connecting to codeload.github.com (codeload.github.com)|140.82.113.9|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: unspecified [application/zip]
 Saving to: ‘6.12.8-beta.zip’
 
-6.12.8-beta.zip                                        [ <=>                                                                                                             ] 664.87K  --.-KB/s    in 0.1s    
+6.12.8-beta.zip                                          [ <=>                                                                                                                  ] 664.87K  --.-KB/s    in 0.03s   
 
-2019-09-15 23:02:58 (5.58 MB/s) - ‘6.12.8-beta.zip’ saved [680828]
+2019-09-20 13:15:09 (20.9 MB/s) - ‘6.12.8-beta.zip’ saved [680828]
 
-orabuntu@ip-10-0-128-124:~/Downloads$
+orabuntu@ip-10-0-134-46:~/Downloads$
 ```
 #### Unzip Orabuntu-LXC Git Archive
 ```
-orabuntu@ip-10-0-128-124:~/Downloads$ unzip 6.12.8-beta.zip 
+orabuntu@ip-10-0-134-46:~/Downloads$ unzip 6.12.8-beta.zip 
 Archive:  6.12.8-beta.zip
 d4d667ad34413a1aa1f2f5f4a7ece2ec4da51abe
    creating: orabuntu-lxc-6.12.8-beta/
@@ -876,7 +879,7 @@ d4d667ad34413a1aa1f2f5f4a7ece2ec4da51abe
   inflating: orabuntu-lxc-6.12.8-beta/uekulele/uekulele-services-3.sh  
   inflating: orabuntu-lxc-6.12.8-beta/uekulele/uekulele-services-4.sh  
   inflating: orabuntu-lxc-6.12.8-beta/uekulele/uekulele-services-5.sh  
-orabuntu@ip-10-0-128-124:~/Downloads$ 
+orabuntu@ip-10-0-134-46:~/Downloads$ 
 ```
 #### Navigate to anylinux directory
 ```
