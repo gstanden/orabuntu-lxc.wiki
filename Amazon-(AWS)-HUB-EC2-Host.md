@@ -33,11 +33,11 @@ Note that in what follows below, [Orabuntu-LXC 6.12.8-beta AMIDE](https://github
 #### Connect to the EC2 host
 
 ```
-ubuntu@slideshow1:~/Downloads$ ssh -i "gilkey1.pem" ubuntu@ec2-3-82-47-118.compute-1.amazonaws.com
-The authenticity of host 'ec2-3-82-47-118.compute-1.amazonaws.com (3.82.47.118)' can't be established.
-ECDSA key fingerprint is SHA256:QJs9MEl3Fbx3DZtnI9+Q8Syvd5a1OUzM6raNDfUe2I0.
+ubuntu@ubuntu-ThinkPad-P72:~/Keys$ ssh -i "gilkey1.pem" ubuntu@ec2-54-88-176-2.compute-1.amazonaws.com
+The authenticity of host 'ec2-54-88-176-2.compute-1.amazonaws.com (54.88.176.2)' can't be established.
+ECDSA key fingerprint is SHA256:og5Rw57VaUHatbGIOLhcffPrDvHNSb5rI5LhJV16nEM.
 Are you sure you want to continue connecting (yes/no)? yes
-Warning: Permanently added 'ec2-3-82-47-118.compute-1.amazonaws.com,3.82.47.118' (ECDSA) to the list of known hosts.
+Warning: Permanently added 'ec2-54-88-176-2.compute-1.amazonaws.com,54.88.176.2' (ECDSA) to the list of known hosts.
 Welcome to Ubuntu 16.04.6 LTS (GNU/Linux 4.4.0-1087-aws x86_64)
 
  * Documentation:  https://help.ubuntu.com
@@ -59,42 +59,42 @@ applicable law.
 To run a command as administrator (user "root"), use "sudo <command>".
 See "man sudo_root" for details.
 
-ubuntu@ip-10-0-128-124:~$
+ubuntu@ip-10-0-134-46:~$
 ```
 #### Update Ubuntu EC2 instance
 ```
-ubuntu@ip-10-0-128-124:~$ sudo apt-get -y update
+ubuntu@ip-10-0-134-46:~$ sudo apt-get -y update
 Hit:1 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial InRelease
 Get:2 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates InRelease [109 kB]
 Get:3 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-backports InRelease [107 kB]
-Get:4 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/universe amd64 Packages [7,532 kB]
-Get:5 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/universe Translation-en [4,354 kB]                              
-Get:6 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/multiverse amd64 Packages [144 kB]                                               
-Get:7 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/multiverse Translation-en [106 kB]                                   
-Get:8 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 Packages [1,024 kB]                                     
-Get:9 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main Translation-en [399 kB]                                   
-Get:10 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/universe amd64 Packages [763 kB]                                  
-Get:11 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/universe Translation-en [319 kB]                             
-Get:12 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/multiverse amd64 Packages [16.7 kB]                                
-Get:13 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/multiverse Translation-en [8,440 B]                           
-Get:14 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-backports/main amd64 Packages [7,280 B]                                     
-Get:15 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-backports/main Translation-en [4,456 B]
-Get:16 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-backports/universe amd64 Packages [8,064 B]
-Get:17 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-backports/universe Translation-en [4,328 B]
-Get:18 http://security.ubuntu.com/ubuntu xenial-security InRelease [109 kB]                       
-Get:19 http://security.ubuntu.com/ubuntu xenial-security/main amd64 Packages [737 kB]
-Get:20 http://security.ubuntu.com/ubuntu xenial-security/main Translation-en [288 kB]
-Get:21 http://security.ubuntu.com/ubuntu xenial-security/universe amd64 Packages [457 kB]
+Get:4 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/universe amd64 Packages [7,532 kB]        
+Get:5 http://security.ubuntu.com/ubuntu xenial-security InRelease [109 kB]                                       
+Get:6 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/universe Translation-en [4,354 kB]                   
+Get:7 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/multiverse amd64 Packages [144 kB]                             
+Get:8 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/multiverse Translation-en [106 kB]                 
+Get:9 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 Packages [1,033 kB]                   
+Get:10 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main Translation-en [402 kB]                
+Get:11 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/universe amd64 Packages [764 kB]                 
+Get:12 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/universe Translation-en [320 kB]           
+Get:13 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/multiverse amd64 Packages [16.7 kB]             
+Get:14 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/multiverse Translation-en [8,440 B]        
+Get:15 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-backports/main amd64 Packages [7,280 B]                  
+Get:16 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-backports/main Translation-en [4,456 B]
+Get:17 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-backports/universe amd64 Packages [8,064 B]
+Get:18 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-backports/universe Translation-en [4,328 B]
+Get:19 http://security.ubuntu.com/ubuntu xenial-security/main amd64 Packages [748 kB]
+Get:20 http://security.ubuntu.com/ubuntu xenial-security/main Translation-en [291 kB]
+Get:21 http://security.ubuntu.com/ubuntu xenial-security/universe amd64 Packages [458 kB]
 Get:22 http://security.ubuntu.com/ubuntu xenial-security/universe Translation-en [187 kB]
 Get:23 http://security.ubuntu.com/ubuntu xenial-security/multiverse amd64 Packages [5,596 B]
 Get:24 http://security.ubuntu.com/ubuntu xenial-security/multiverse Translation-en [2,676 B]
-Fetched 16.7 MB in 4s (3,665 kB/s)                     
+Fetched 16.7 MB in 3s (4,371 kB/s)                      
 Reading package lists... Done
-ubuntu@ip-10-0-128-124:~$ 
+ubuntu@ip-10-0-134-46:~$ 
 ```
 #### Upgrade Ubuntu EC2 instance
 ```
-ubuntu@ip-10-0-128-124:~$ sudo apt-get -y upgrade
+ubuntu@ip-10-0-134-46:~$ sudo apt-get -y upgrade
 Reading package lists... Done
 Building dependency tree       
 Reading state information... Done
@@ -104,10 +104,10 @@ The following packages have been kept back:
 The following packages will be upgraded:
   apport bash bind9-host bsdutils btrfs-tools bzip2 cloud-init curl dh-python dnsutils dpkg friendly-recovery grub-legacy-ec2 libbind9-140 libblkid1 libbz2-1.0 libcurl3-gnutls libdns-export162 libdns162
   libexpat1 libfdisk1 libfreetype6 libglib2.0-0 libglib2.0-data libisc-export160 libisc160 libisccc140 libisccfg140 libldap-2.4-2 liblwres141 libmount1 libmspack0 libpam-systemd libpython3.5
-  libpython3.5-minimal libpython3.5-stdlib libsmartcols1 libsystemd0 libudev1 libuuid1 mount patch psmisc python3-apport python3-problem-report python3-software-properties python3.5 python3.5-minimal
-  snapd software-properties-common systemd systemd-sysv tzdata ubuntu-core-launcher ubuntu-minimal ubuntu-server ubuntu-standard udev util-linux uuid-runtime
-60 upgraded, 0 newly installed, 0 to remove and 3 not upgraded.
-Need to get 34.1 MB of archives.
+  libpython3.5-minimal libpython3.5-stdlib libsmartcols1 libsystemd0 libudev1 libuuid1 mount patch psmisc python3-apport python3-problem-report python3-software-properties python3.5 python3.5-minimal snapd
+  software-properties-common sosreport systemd systemd-sysv tzdata ubuntu-core-launcher ubuntu-minimal ubuntu-server ubuntu-standard udev util-linux uuid-runtime
+61 upgraded, 0 newly installed, 0 to remove and 3 not upgraded.
+Need to get 34.2 MB of archives.
 After this operation, 1,067 kB of additional disk space will be used.
 Get:1 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 bash amd64 4.3-14ubuntu1.4 [583 kB]
 Get:2 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 bsdutils amd64 1:2.27.1-6ubuntu3.8 [50.4 kB]
@@ -166,10 +166,11 @@ Get:54 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 
 Get:55 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 patch amd64 2.7.5-1ubuntu0.16.04.2 [90.8 kB]
 Get:56 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 software-properties-common all 0.96.20.9 [9,452 B]
 Get:57 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 python3-software-properties all 0.96.20.9 [20.1 kB]
-Get:58 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 grub-legacy-ec2 all 19.2-24-ge7881d5c-0ubuntu1~16.04.1 [27.5 kB]
-Get:59 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 ubuntu-server amd64 1.361.4 [2,674 B]
-Get:60 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 cloud-init all 19.2-24-ge7881d5c-0ubuntu1~16.04.1 [406 kB]
-Fetched 34.1 MB in 0s (58.1 MB/s)
+Get:58 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 sosreport amd64 3.6-1ubuntu0.16.04.3 [138 kB]
+Get:59 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 grub-legacy-ec2 all 19.2-24-ge7881d5c-0ubuntu1~16.04.1 [27.5 kB]
+Get:60 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 ubuntu-server amd64 1.361.4 [2,674 B]
+Get:61 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 cloud-init all 19.2-24-ge7881d5c-0ubuntu1~16.04.1 [406 kB]
+Fetched 34.2 MB in 0s (54.2 MB/s)
 Extracting templates from packages: 100%
 Preconfiguring packages ...
 (Reading database ... 51363 files and directories currently installed.)
@@ -360,6 +361,8 @@ Preparing to unpack .../software-properties-common_0.96.20.9_all.deb ...
 Unpacking software-properties-common (0.96.20.9) over (0.96.20.8) ...
 Preparing to unpack .../python3-software-properties_0.96.20.9_all.deb ...
 Unpacking python3-software-properties (0.96.20.9) over (0.96.20.8) ...
+Preparing to unpack .../sosreport_3.6-1ubuntu0.16.04.3_amd64.deb ...
+Unpacking sosreport (3.6-1ubuntu0.16.04.3) over (3.6-1ubuntu0.16.04.2) ...
 Preparing to unpack .../grub-legacy-ec2_19.2-24-ge7881d5c-0ubuntu1~16.04.1_all.deb ...
 Leaving 'diversion of /usr/sbin/grub-set-default to /usr/sbin/grub-set-default.real by grub-legacy-ec2'
 Unpacking grub-legacy-ec2 (19.2-24-ge7881d5c-0ubuntu1~16.04.1) over (19.1-1-gbaa47854-0ubuntu1~16.04.1) ...
@@ -394,8 +397,8 @@ Setting up ubuntu-core-launcher (2.40) ...
 Setting up tzdata (2019b-0ubuntu0.16.04) ...
 
 Current default time zone: 'Etc/UTC'
-Local time is now:      Sun Sep 15 22:50:56 UTC 2019.
-Universal Time is now:  Sun Sep 15 22:50:56 UTC 2019.
+Local time is now:      Fri Sep 20 13:03:51 UTC 2019.
+Universal Time is now:  Fri Sep 20 13:03:51 UTC 2019.
 Run 'dpkg-reconfigure tzdata' if you wish to change it.
 
 Setting up dh-python (2.20151103ubuntu1.2) ...
@@ -431,6 +434,7 @@ Setting up libmspack0:amd64 (0.5-1ubuntu0.16.04.4) ...
 Setting up patch (2.7.5-1ubuntu0.16.04.2) ...
 Setting up python3-software-properties (0.96.20.9) ...
 Setting up software-properties-common (0.96.20.9) ...
+Setting up sosreport (3.6-1ubuntu0.16.04.3) ...
 Setting up grub-legacy-ec2 (19.2-24-ge7881d5c-0ubuntu1~16.04.1) ...
 Searching for GRUB installation directory ... found: /boot/grub
 Searching for default file ... found: /boot/grub/default
@@ -449,11 +453,11 @@ Processing triggers for initramfs-tools (0.122ubuntu8.14) ...
 update-initramfs: Generating /boot/initrd.img-4.4.0-1087-aws
 W: mdadm: /etc/mdadm/mdadm.conf defines no arrays.
 Processing triggers for libc-bin (2.23-0ubuntu11) ...
-ubuntu@ip-10-0-128-124:~$ 
+ubuntu@ip-10-0-134-46:~$ 
 ```
 #### Install packages
 ```
-ubuntu@ip-10-0-128-124:~$ sudo apt-get -y install wget unzip net-tools bind9utils
+ubuntu@ip-10-0-134-46:~$ sudo apt-get -y install wget unzip net-tools bind9utils
 Reading package lists... Done
 Building dependency tree       
 Reading state information... Done
@@ -477,7 +481,7 @@ Get:6 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 l
 Get:7 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 python amd64 2.7.12-1~16.04 [137 kB]
 Get:8 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial-updates/main amd64 bind9utils amd64 1:9.10.3.dfsg.P4-8ubuntu1.15 [201 kB]
 Get:9 http://us-east-1.ec2.archive.ubuntu.com/ubuntu xenial/main amd64 unzip amd64 6.0-20ubuntu1 [158 kB]
-Fetched 4,241 kB in 0s (43.4 MB/s)
+Fetched 4,241 kB in 0s (35.7 MB/s)
 Selecting previously unselected package libpython2.7-minimal:amd64.
 (Reading database ... 51364 files and directories currently installed.)
 Preparing to unpack .../libpython2.7-minimal_2.7.12-1ubuntu0~16.04.8_amd64.deb ...
@@ -521,32 +525,32 @@ Setting up libpython-stdlib:amd64 (2.7.12-1~16.04) ...
 Setting up python (2.7.12-1~16.04) ...
 Setting up bind9utils (1:9.10.3.dfsg.P4-8ubuntu1.15) ...
 Setting up unzip (6.0-20ubuntu1) ...
-ubuntu@ip-10-0-128-124:~$ 
+ubuntu@ip-10-0-134-46:~$ 
 ```
 #### Download Orabuntu-LXC Git Archive
 ```
-ubuntu@ip-10-0-128-124:~$ wget https://github.com/gstanden/orabuntu-lxc/archive/6.12.8-beta.zip
---2019-09-15 22:52:07--  https://github.com/gstanden/orabuntu-lxc/archive/6.12.8-beta.zip
-Resolving github.com (github.com)... 140.82.114.4
-Connecting to github.com (github.com)|140.82.114.4|:443... connected.
+ubuntu@ip-10-0-134-46:~$ wget https://github.com/gstanden/orabuntu-lxc/archive/6.12.8-beta.zip
+--2019-09-20 13:07:08--  https://github.com/gstanden/orabuntu-lxc/archive/6.12.8-beta.zip
+Resolving github.com (github.com)... 192.30.253.113
+Connecting to github.com (github.com)|192.30.253.113|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://codeload.github.com/gstanden/orabuntu-lxc/zip/6.12.8-beta [following]
---2019-09-15 22:52:07--  https://codeload.github.com/gstanden/orabuntu-lxc/zip/6.12.8-beta
-Resolving codeload.github.com (codeload.github.com)... 192.30.253.121
-Connecting to codeload.github.com (codeload.github.com)|192.30.253.121|:443... connected.
+--2019-09-20 13:07:08--  https://codeload.github.com/gstanden/orabuntu-lxc/zip/6.12.8-beta
+Resolving codeload.github.com (codeload.github.com)... 140.82.113.9
+Connecting to codeload.github.com (codeload.github.com)|140.82.113.9|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: unspecified [application/zip]
 Saving to: ‘6.12.8-beta.zip’
 
-6.12.8-beta.zip                                        [ <=>                                                                                                             ] 664.87K  --.-KB/s    in 0.1s    
+6.12.8-beta.zip                                          [ <=>                                                                                                                  ] 664.87K  --.-KB/s    in 0.1s    
 
-2019-09-15 22:52:08 (5.76 MB/s) - ‘6.12.8-beta.zip’ saved [680828]
+2019-09-20 13:07:08 (5.53 MB/s) - ‘6.12.8-beta.zip’ saved [680828]
 
-ubuntu@ip-10-0-128-124:~$
+ubuntu@ip-10-0-134-46:~$
 ```
 #### Unzip Orabuntu-LXC Git Archive
 ```
-ubuntu@ip-10-0-128-124:~$ unzip 6.12.8-beta.zip 
+ubuntu@ip-10-0-134-46:~$ unzip 6.12.8-beta.zip 
 Archive:  6.12.8-beta.zip
 d4d667ad34413a1aa1f2f5f4a7ece2ec4da51abe
    creating: orabuntu-lxc-6.12.8-beta/
@@ -668,13 +672,13 @@ d4d667ad34413a1aa1f2f5f4a7ece2ec4da51abe
   inflating: orabuntu-lxc-6.12.8-beta/uekulele/uekulele-services-3.sh  
   inflating: orabuntu-lxc-6.12.8-beta/uekulele/uekulele-services-4.sh  
   inflating: orabuntu-lxc-6.12.8-beta/uekulele/uekulele-services-5.sh  
-ubuntu@ip-10-0-128-124:~$  
+ubuntu@ip-10-0-134-46:~$  
 ```
 #### Create Orabuntu-LXC User
 ```
-ubuntu@ip-10-0-128-124:~$ cd orabuntu-lxc-6.12.8-beta/orabuntu/
-ubuntu@ip-10-0-128-124:~/orabuntu-lxc-6.12.8-beta/orabuntu$ ./orabuntu-services-0.sh
-ubuntu@ip-10-0-128-124:~/orabuntu-lxc-6.12.8-beta/orabuntu$
+ubuntu@ip-10-0-134-46:~$ cd orabuntu-lxc-6.12.8-beta/orabuntu/
+ubuntu@ip-10-0-134-46:~/orabuntu-lxc-6.12.8-beta/orabuntu$ ./orabuntu-services-0.sh
+ubuntu@ip-10-0-134-46:~/orabuntu-lxc-6.12.8-beta/orabuntu$
 ```
 #### Verify Orabuntu-LXC User
 ```
@@ -684,10 +688,10 @@ ubuntu@ip-10-0-128-124:~/orabuntu-lxc-6.12.8-beta/orabuntu$
 ```
 #### Reboot Ubuntu EC2 Instance
 ```
-ubuntu@ip-10-0-128-124:~$ sudo reboot
-Connection to ec2-3-82-47-118.compute-1.amazonaws.com closed by remote host.
-Connection to ec2-3-82-47-118.compute-1.amazonaws.com closed.
-ubuntu@slideshow1:~/Downloads$ 
+ubuntu@ip-10-0-134-46:~/orabuntu-lxc-6.12.8-beta/orabuntu$ sudo reboot
+Connection to ec2-54-88-176-2.compute-1.amazonaws.com closed by remote host.
+Connection to ec2-54-88-176-2.compute-1.amazonaws.com closed.
+ubuntu@ubuntu-ThinkPad-P72:~/Keys$  
 ```
 #### Login Ubuntu EC2 Instance
 ```
