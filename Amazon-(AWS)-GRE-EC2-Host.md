@@ -28,7 +28,7 @@ Currently the installation of Orabuntu-LXC on AWS is almost totally automated bu
 
 Orabuntu-LXC has a custom AMI on the roadmap for 2018 but it is not yet available so these manual steps still need to be done.
 
-Note that in what follows below, [Orabuntu-LXC 6.12.8-beta AMIDE](https://github.com/gstanden/orabuntu-lxc/releases) or higher version must be used for multi-host federations of a HUB EC2 host with one or more GRE SPOKE EC2 hosts.
+Note that in what follows below, [Orabuntu-LXC 6.12.9-beta AMIDE](https://github.com/gstanden/orabuntu-lxc/releases) or higher version must be used for multi-host federations of a HUB EC2 host with one or more GRE SPOKE EC2 hosts.
 
 #### Connect to the EC2 host
 
