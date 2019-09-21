@@ -1084,8 +1084,8 @@ Display Installation Parameters ...
 Linux Host Flavor         = Ubuntu
 Linux Host Release        = 16.04
 Linux Host Base Release   = 16
-Oracle Container Version  = 6.6
-Oracle Container Count    = 3
+Oracle Container Version  = 7.3
+Oracle Container Count    = 4
 Domain1                   = urdomain1.com
 Domain2                   = urdomain2.com
 NameServer                = afns1
