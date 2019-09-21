@@ -1107,7 +1107,7 @@ BaseNet1                  = 10.209.53
 Switch IP (sw1)           = 10.209.53.202
 DistDir                   = /home/orabuntu/orabuntu-lxc-master
 SubDirName                = orabuntu
-Product                   = workspaces
+Product                   = oracle-db
 
 ==============================================
 Display Installation Parameters complete.     
