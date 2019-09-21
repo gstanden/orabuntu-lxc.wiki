@@ -818,7 +818,7 @@ orabuntu@ip-10-0-134-46:~/.ssh$
 #### Create Authorized Keys File on GRE host
 
 ##### Be sure to connect as the "orabuntu" user before doing this step.
-
+```
 orabuntu@ip-10-0-134-214:~$ cd .ssh
 orabuntu@ip-10-0-134-214:~/.ssh$ ls -lrt
 total 8
@@ -839,7 +839,7 @@ orabuntu@ip-10-0-134-214:~/.ssh$ cat authorized_keys
 ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDSEgdhlPrDiujq/ilDZF+b7xgnuljcPtXFUyY16AQwK1S6BWZWFv+Ct7aaMQ6m49s5p3iJUL4w+x6FRqLA6r/6wu04zIOQU5KQWBBbTKSoRbXjOuJb66ODg4brzxXboA+lbAw3EdeAdRUtXij/ZkIwMWNitT799ey5Mp8mBu0sUe2tv09gHWvnF3T52vb6otsEENHOoCSu0z+DibZuD2KJgUhn6Prnrdz2zNrW3V2l8Uwi3X5BAhoQl8QkNV2Aj5VJSwiJqnIR5Hn8oiAsLl21Mt3gkpaUA9aMUz7RqLdZT1FIlTCy0Zp+5BOACCS2KGkgRJ+qFmyWbvtFCVPy+iiL orabuntu@ip-10-0-134-214
 ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDCJ97hVZLvlbHxPvWfFY+SKCryqbyn7FweH3hEXHYGFhTBX1MukE3C0ZsxnkIR2Pdp4sDbuFhqwOAAmNZTd70qIzAZAcTZtT2eVy2o3Dmyej73wlBTu52vH2Pu15ybSXJPp9E17KgchRpkl7jkIKB7ANeHEb8dLmHPkUSxBbt82AwNpa9FyPmThkkgybLD+75MX8BUz1QXQtzMKdTgCYhMN6kALc3OvR/+TgeHuj8e3eXdYLkyg8iy/WAc9CDziiOpzX//Z0wnPMraoD3GOH24qp8BzFYjjPbEiq4xEzyc9L0Q0WOcp6zglWDZ6SA5s6PMH74d3lSzhsLAJCx9ZeLB orabuntu@ip-10-0-134-46
 orabuntu@ip-10-0-134-214:~/.ssh$
-
+```
 #### Test No-Password SSH between HUB and GRE hosts
 ```
 ubuntu@ubuntu-ThinkPad-P72:~/Keys$ ssh -i "gilkey1.pem" ubuntu@ec2-54-167-198-6.compute-1.amazonaws.com
